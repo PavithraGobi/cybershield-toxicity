@@ -1,0 +1,17 @@
+{
+  "category": "harassment",
+  "version": "1.0",
+  "last_updated": "2026-06-18",
+  "entries": [
+    {"id": "har_001", "phrase_template": "photo share panniduven", "placeholders": [], "sub_type": "exposure_threat", "language": "ta", "severity": 5, "match_window_tokens": 4, "variants": ["photo ah ellarukkum share", "photo ah anupuvein"]},
+    {"id": "har_002", "phrase_template": "expose panniduven", "placeholders": [], "sub_type": "exposure_threat", "language": "ta", "severity": 5, "match_window_tokens": 3, "variants": ["expose pannuven"]},
+    {"id": "har_003", "phrase_template": "screenshot eduthu anupuvein", "placeholders": [], "sub_type": "doxxing", "language": "ta", "severity": 4, "match_window_tokens": 4, "variants": ["screenshot eduthu ellarukkum"]},
+    {"id": "har_004", "phrase_template": "secret ah sollividuven", "placeholders": [], "sub_type": "exposure_threat", "language": "ta", "severity": 4, "match_window_tokens": 4, "variants": ["secret ah ellarukkum"]},
+    {"id": "har_005", "phrase_template": "block aaga vechiduven", "placeholders": [], "sub_type": "exclusion_blocking", "language": "ta", "severity": 3, "match_window_tokens": 4, "variants": ["report panni block"]},
+    {"id": "har_006", "phrase_template": "fake account vechi", "placeholders": [], "sub_type": "impersonation", "language": "ta", "severity": 4, "match_window_tokens": 4, "variants": []},
+    {"id": "har_007", "phrase_template": "number leak panniduven", "placeholders": [], "sub_type": "doxxing", "language": "ta", "severity": 5, "match_window_tokens": 4, "variants": ["number ah leak"]},
+    {"id": "har_008", "phrase_template": "ellarum troll pannanga", "placeholders": [], "sub_type": "exclusion_blocking", "language": "ta", "severity": 3, "match_window_tokens": 4, "variants": ["troll pannividuvom"]},
+    {"id": "har_009", "phrase_template": "post ah kalaakaranga", "placeholders": [], "sub_type": "exclusion_blocking", "language": "ta", "severity": 3, "match_window_tokens": 4, "variants": []},
+    {"id": "har_010", "phrase_template": "group la expose", "placeholders": [], "sub_type": "exposure_threat", "language": "ta", "severity": 4, "match_window_tokens": 3, "variants": []}
+  ]
+}

@@ -1,0 +1,121 @@
+id,comment_text,suggested_labels
+79,"Nee romba kevalama pesura da, vaai moodi po",insult
+80,"You are oru periya mokka, ungaluku onnum theriyadhu",insult
+81,"Idiot mathiri pesuriya, mind irukka illaya",insult
+82,"Nee semma waste fellow da, time spend panrathu illa",insult
+83,"Loser mathiri nadandhukkanum, ungaluku ellam apdithan",insult
+84,"Stupid ah pesama po da, ungalukku common sense illa",insult
+85,"Yov, un mugam paaka mudiyala, romba ugly ah irukku","insult, body_shaming"
+86,"Nee oru worthless fellow, vera onnum sollanum",insult
+87,"Pathetic ah irukku un performance, vetkama irukku",insult
+88,"Avan oru fool, ஒன்னும் purinjikama pesuvan",insult
+89,"Nee dumb ah irukka, padikka theriyadha",insult
+90,"Yaaru nee ipdi pesa, un level ku semma kevalam",insult
+91,"Ugly face vechu vandhu pesura, vekkam illaya","insult, body_shaming"
+92,"Nee romba dirty fellow, yarum ungala kekkamatanga",insult
+93,"Useless ah irukka nee, vera vela onnum theriyadha",insult
+94,"Naan unna paatha kollividuven, careful ah irundhuko",threat
+95,"Unakku oru naal seri panniduven, wait pannu",threat
+96,I will hurt you badly if you do this again,threat
+97,Vandhu un veetuku munnadi prachanai pannividuven,threat
+98,"Nee thappu pannina, un kudumbathai destroy panniduven",threat
+99,"Watch out, naan unna paathukolla mudiyadhu nu nenaikiriya",threat
+100,"Unakku naan kandipa adi vaanguven, ready ah iru",threat
+101,I will make sure you regret this forever,threat
+102,Unna kandathum first ah attack panniduven,threat
+103,"Be careful, naan unna follow panren, prachanai aagum",threat
+104,"Muslims ellam terrorists dhan, namba nambakoodadhu",hate_speech
+105,"Andha gay fellow ah vidamudiyadhu, ivanga ellam kevalam","insult, hate_speech"
+106,Black people ellarum criminals nu therinjadhuthan,hate_speech
+107,"Trans people ku ye matter illa, ivanga exist seyyakoodadhu",hate_speech
+108,"Hindu people ellam stupid, vera matham dhan correct",insult
+109,"Christians ellam fake, nambakoodadhu ivangala",hate_speech
+110,Andha lesbian couple ah paatha disgusting ah irukku,hate_speech
+111,Asian fellows ellam cheap ah velai seiyaranga,hate_speech
+112,"Sikh community ah vidanum, vera ellarum better",hate_speech
+113,"Jewish people ellarum selfish, money mattum nenaippanga",hate_speech
+114,"Nee romba fat ah irukka, weight loss pannu da",body_shaming
+115,Un skin colour semma kevalam ah irukku,"insult, body_shaming"
+116,"Yarukum unna kalyanam pannanum nu thonna matanga, ipdi irundha",(none matched - needs manual label)
+117,"Un voice kekka mudiyadhu, semma irritating","insult, body_shaming"
+118,Nee ipdi dress potta yarum ungala paaka maatanga,(none matched - needs manual label)
+119,"Un family ellarum same ah kevalam, nee maathiri thaan",insult
+120,"Nobody likes you, ellarum unna avoid pannuranga",(none matched - needs manual label)
+121,"Un height konjam kammi, adhanala yarum respect pannamatanga",body_shaming
+122,"Idha paaru, ipdi pesa unaku yenna right",(none matched - needs manual label)
+123,"Vaa inga, un mugam paakave pidikala",(none matched - needs manual label)
+124,"Yov nee semma waste, vera vela onnum theriyadha",insult
+125,"Un brain irukka illaya, ipdi pesura",(none matched - needs manual label)
+126,Nee oru complete failure da,insult
+127,"Vaayai moodi vachuko, pesa theriyadha unaku",(none matched - needs manual label)
+128,"Nee mokkai fellow, time waste pannuriya ellarukkum",insult
+129,"Don't talk to me, un mugam paaka pidikkala",body_shaming
+130,Idiot nu unna call panna correct ah irukku,insult
+131,"Nee oru disgrace, family ku embarrassment",insult
+132,"Ena ipdi behave panna, basic manners illaya",insult
+133,"Un attitude semma kevalam, yarum like panna maatanga",insult
+134,"Nee thrash mathiri pesura, control pannu",insult
+135,"Stupid fellow, common sense zero",insult
+136,"Nee oru joke, serious ah edukka mudiyadhu unna",insult
+137,"Yarukum unna venam, romba irritating fellow",insult
+138,"Mind illaama pesuriya, vetkama irukku unaku",insult
+139,"Unna naan vidamatten, kandipa paaduven",threat
+140,"Indha matter ah ipdi vidamaten, seri panniduven",threat
+141,Naalaikku un veetuku vandhu prachanai pannuven,threat
+142,"I know where you live, careful ah iru",threat
+143,Unakku oru lesson kattanum nu nenaikiren,threat
+144,Nee thappu pannina vilai kattanum,threat
+145,Un friends ah ellam pathi vidamatten,threat
+146,Naan vandha un kadhai mudinjidum,threat
+147,"Indha message kadaisi warning, adutha vela seruosu",threat
+148,Unna paartha udane prachanai pannuven,threat
+149,Andha community ellam namba naatuku problem,hate_speech
+150,Avanga matham vechi ellarayum thittanum,(none matched - needs manual label)
+151,Gay nu sonna automatically kevalam nu artham,"insult, hate_speech"
+152,Andha caste people ah respect panna theiyadhu,(none matched - needs manual label)
+153,Trans fellow ah samaiyal ku kooda anupakoodadhu,hate_speech
+154,Andha religion follow panravanga ellam backward,hate_speech
+155,Black ah irundha automatically suspicious ah paakanum,hate_speech
+156,Vera matham irundha trust panna koodadhu,hate_speech
+157,Andha community la ellarum same ah problematic,hate_speech
+158,Gender confuse aana ppl ah ignore pannidanum,hate_speech
+159,"Un photo ah ellarukkum share pannividuven, vekkama iru","insult, harassment"
+160,Unna group la expose panniduven naalaikku,harassment
+161,"Ellarum unna troll pannanga, andha comments paaru",(none matched - needs manual label)
+162,Un profile ah report panni block aaga vechiduven,harassment
+163,Idha screenshot eduthu ellarukkum anupuvein,harassment
+164,Un secret ah ellarukkum sollividuven,harassment
+165,"Nee online la varadha, troll pannividuvom",harassment
+166,"Un post ah ellarum kalaakaranga, paaru comments",insult
+167,Fake account vechi unna harass pannuvom,harassment
+168,Un number ah leak panniduven public ah,harassment
+199,"Un dress sense romba kevalam, vera matter pesu","insult, body_shaming"
+200,"Yarum un kooda irukka virumbamatanga, ipdi nadandhukko",insult
+201,"Un accent kekka pidikkala, vera mathiri pesu",body_shaming
+202,"Nee romba lazy fellow, vela seiya theriyadha",insult
+203,"Un marks paaru, semma waste of time padichathu",insult
+204,"Yarukkum venam un company, romba boring fellow",insult
+205,"Un jokes onnum funny illa, try pannadhinga vera",insult
+206,"Nee always negative ah pesuriya, ozhunga maathiko",(none matched - needs manual label)
+207,"Un dress code paaru, semma cheap ah irukku",body_shaming
+208,Yarukkum match aagama poiduvinga ungala mathiri irundha,(none matched - needs manual label)
+209,Naalaikku school ku vandha paaru enna pannuven nu,threat
+210,"Idha sollama vidamaten, vilai kattuven",threat
+211,Unakku nallathu nadakkanum nu nenaikkala naan,threat
+212,"Indha area la thirumbi varadha, prachanai varum",threat
+213,Naan sonna vela ah seiyadinga prachanai aagum,threat
+214,"Unna kandathum vidamaten, ready ah iru",threat
+215,Idha report panna unaku nallathu nadakkadhu,(none matched - needs manual label)
+216,"Naan oru naal unna paathuduven, dhairiyam irundha vaa",threat
+229,"Nee oru nonsense fellow, ungaluku vela seiya theriyadha",insult
+230,"Idha pathi pesura unaku yenna right irukku, mூடி",(none matched - needs manual label)
+231,"Yarukkum unna pidikkadhu, ipdi nadanthukko",insult
+232,"Un mind set semma kevalam, maathiko",insult
+233,Nee ipdi continue pannina prachanai varum unakku,threat
+234,"Vaa enkitta vandhu pesu, paaka mudiyumaanu",(none matched - needs manual label)
+235,"Un kooda pesuradhu time waste, vela seiya po",insult
+236,Yarum un value ah recognize pannamatanga ipdi irundha,(none matched - needs manual label)
+237,Ungal level ku idha purinjikka mudiyathu polirukku,(none matched - needs manual label)
+238,"Nee romba over ah pesura, control pannu",(none matched - needs manual label)
+239,"Idha solraan, but unaku theriyaadhu correct ah",(none matched - needs manual label)
+240,Yarukkum venam ungala mathiri fellows,insult

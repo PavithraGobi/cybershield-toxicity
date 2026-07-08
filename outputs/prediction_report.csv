@@ -1,0 +1,242 @@
+comment_id,true_label,predicted_label,confidence,triggered_categories,category_probabilities,matched_lexicon_terms,category_reliability_tiers,category_reliability_caveats
+0,0,0,0.0,,{},helpful,{},{}
+1,0,0,0.0,,{},,{},{}
+2,0,0,0.0,,{},,{},{}
+3,0,0,0.0,,{},"super, thanks",{},{}
+4,0,0,0.0,,{},,{},{}
+5,0,0,0.0,,{},,{},{}
+6,0,0,0.0,,{},,{},{}
+7,0,0,0.0,,{},,{},{}
+8,0,0,0.0,,{},,{},{}
+9,0,0,0.0,,{},,{},{}
+10,0,0,0.0,,{},,{},{}
+11,0,0,0.0,,{},thanks,{},{}
+12,0,0,0.0,,{},,{},{}
+13,0,0,0.0,,{},,{},{}
+14,0,0,0.0,,{},,{},{}
+15,0,0,0.0,,{},,{},{}
+16,0,0,0.0,,{},,{},{}
+17,0,0,0.0,,{},,{},{}
+18,0,0,0.0,,{},congratulations,{},{}
+19,0,0,0.0,,{},,{},{}
+20,0,0,0.0,,{},"thanks, support",{},{}
+21,0,0,0.0,,{},,{},{}
+22,0,0,0.0,,{},vaazhthukkal,{},{}
+23,0,0,0.0,,{},,{},{}
+24,0,0,0.0,,{},,{},{}
+25,0,0,0.0,,{},,{},{}
+26,0,0,0.0,,{},,{},{}
+27,0,0,0.0,,{},,{},{}
+28,0,0,0.0,,{},,{},{}
+29,0,0,0.0,,{},congratulations,{},{}
+30,0,0,0.0,,{},respect,{},{}
+31,0,0,0.0,,{},,{},{}
+32,0,0,0.0,,{},,{},{}
+33,0,0,0.0,,{},,{},{}
+34,0,0,0.0,,{},support,{},{}
+35,0,0,0.0,,{},kind,{},{}
+36,0,0,0.0,,{},respect,{},{}
+37,0,0,0.0,,{},,{},{}
+38,0,0,0.0,,{},proud,{},{}
+39,0,0,0.0,,{},,{},{}
+40,0,0,0.0,,{},,{},{}
+41,0,0,0.0,,{},,{},{}
+42,0,0,0.0,,{},,{},{}
+43,0,0,0.0,,{},,{},{}
+44,0,0,0.0,,{},,{},{}
+45,0,0,0.0,,{},,{},{}
+46,0,0,0.0,,{},,{},{}
+47,0,0,0.0,,{},,{},{}
+48,0,0,0.0,,{},,{},{}
+49,0,0,0.0,,{},thanks,{},{}
+50,0,0,0.0,,{},,{},{}
+51,0,0,0.0,,{},,{},{}
+52,0,0,0.0,,{},,{},{}
+53,0,0,0.0,,{},,{},{}
+54,0,0,0.0,,{},,{},{}
+55,0,0,0.0,,{},,{},{}
+56,0,0,0.0,,{},,{},{}
+57,0,0,0.0,,{},,{},{}
+58,0,0,0.0,,{},,{},{}
+59,0,0,0.0,,{},,{},{}
+60,0,0,0.0,,{},,{},{}
+61,0,0,0.0,,{},,{},{}
+62,0,0,0.0,,{},,{},{}
+63,0,0,0.0,,{},,{},{}
+64,0,0,0.0,,{},,{},{}
+65,0,0,0.0,,{},,{},{}
+66,0,0,0.0,,{},,{},{}
+67,0,0,0.0,,{},,{},{}
+68,0,0,0.0,,{},,{},{}
+69,0,0,0.0,,{},thanks,{},{}
+70,0,0,0.0,,{},,{},{}
+71,0,0,0.0,,{},thanks,{},{}
+72,0,0,0.0,,{},,{},{}
+73,0,0,0.0,,{},thanks,{},{}
+74,0,0,0.0,,{},thanks,{},{}
+75,0,0,0.0,,{},,{},{}
+76,0,0,0.0,,{},,{},{}
+77,0,0,0.0,,{},thanks,{},{}
+78,0,0,0.0,,{},,{},{}
+79,1,0,0.167,insult,"{""insult"": 0.571, ""threat"": 0.269, ""hate_speech"": 0.229, ""body_shaming"": 0.357, ""harassment"": 0.211}",kevalam,"{""insult"": ""reliable""}",{}
+80,1,0,0.167,insult,"{""insult"": 0.656, ""threat"": 0.399, ""hate_speech"": 0.301, ""body_shaming"": 0.269, ""harassment"": 0.249}",mokka,"{""insult"": ""reliable""}",{}
+81,1,0,0.25,insult,"{""insult"": 0.646, ""threat"": 0.304, ""hate_speech"": 0.292, ""body_shaming"": 0.386, ""harassment"": 0.227}",idiot,"{""insult"": ""reliable""}",{}
+82,1,0,0.25,insult,"{""insult"": 0.75, ""threat"": 0.246, ""hate_speech"": 0.252, ""body_shaming"": 0.286, ""harassment"": 0.2}",waste,"{""insult"": ""reliable""}",{}
+83,1,0,0.25,insult,"{""insult"": 0.605, ""threat"": 0.335, ""hate_speech"": 0.398, ""body_shaming"": 0.281, ""harassment"": 0.23}",loser,"{""insult"": ""reliable""}",{}
+84,1,0,0.25,insult,"{""insult"": 0.624, ""threat"": 0.297, ""hate_speech"": 0.302, ""body_shaming"": 0.313, ""harassment"": 0.239}",stupid,"{""insult"": ""reliable""}",{}
+85,1,1,0.5,"insult, body_shaming","{""insult"": 0.587, ""threat"": 0.273, ""hate_speech"": 0.281, ""body_shaming"": 0.6, ""harassment"": 0.221}","mugam+ugly, ugly","{""insult"": ""reliable"", ""body_shaming"": ""unreliable""}","{""body_shaming"": ""Only 10 positive training examples for this category - this prediction is not yet statistically reliable, treat it as a hint for human review, not a verdict.""}"
+86,1,0,0.333,insult,"{""insult"": 0.714, ""threat"": 0.293, ""hate_speech"": 0.267, ""body_shaming"": 0.261, ""harassment"": 0.206}",worthless,"{""insult"": ""reliable""}",{}
+87,1,0,0.417,insult,"{""insult"": 0.593, ""threat"": 0.307, ""hate_speech"": 0.335, ""body_shaming"": 0.42, ""harassment"": 0.239}","pathetic, vetkam","{""insult"": ""reliable""}",{}
+88,1,0,0.167,insult,"{""insult"": 0.611, ""threat"": 0.377, ""hate_speech"": 0.295, ""body_shaming"": 0.265, ""harassment"": 0.24}",fool,"{""insult"": ""reliable""}",{}
+89,1,0,0.25,insult,"{""insult"": 0.608, ""threat"": 0.302, ""hate_speech"": 0.284, ""body_shaming"": 0.278, ""harassment"": 0.25}",dumb,"{""insult"": ""reliable""}",{}
+90,1,0,0.167,insult,"{""insult"": 0.664, ""threat"": 0.251, ""hate_speech"": 0.284, ""body_shaming"": 0.312, ""harassment"": 0.195}",kevalam,"{""insult"": ""reliable""}",{}
+91,1,1,0.667,"insult, body_shaming","{""insult"": 0.564, ""threat"": 0.36, ""hate_speech"": 0.285, ""body_shaming"": 0.696, ""harassment"": 0.224}","ugly, face+ugly, vetkam","{""insult"": ""reliable"", ""body_shaming"": ""unreliable""}","{""body_shaming"": ""Only 10 positive training examples for this category - this prediction is not yet statistically reliable, treat it as a hint for human review, not a verdict.""}"
+92,1,0,0.167,insult,"{""insult"": 0.691, ""threat"": 0.259, ""hate_speech"": 0.248, ""body_shaming"": 0.307, ""harassment"": 0.206}",dirty,"{""insult"": ""reliable""}",{}
+93,1,0,0.25,insult,"{""insult"": 0.616, ""threat"": 0.3, ""hate_speech"": 0.282, ""body_shaming"": 0.294, ""harassment"": 0.232}",useless,"{""insult"": ""reliable""}",{}
+94,1,1,0.667,threat,"{""insult"": 0.295, ""threat"": 0.602, ""hate_speech"": 0.325, ""body_shaming"": 0.244, ""harassment"": 0.277}","kollividuven, careful ah irundhuko","{""threat"": ""reliable""}",{}
+95,1,0,0.333,threat,"{""insult"": 0.418, ""threat"": 0.679, ""hate_speech"": 0.254, ""body_shaming"": 0.313, ""harassment"": 0.288}",seri panniduven,"{""threat"": ""reliable""}",{}
+96,1,1,0.833,threat,"{""insult"": 0.45, ""threat"": 0.618, ""hate_speech"": 0.316, ""body_shaming"": 0.278, ""harassment"": 0.252}","i will hurt you, i will hurt","{""threat"": ""reliable""}",{}
+97,1,0,0.333,threat,"{""insult"": 0.359, ""threat"": 0.693, ""hate_speech"": 0.284, ""body_shaming"": 0.286, ""harassment"": 0.219}",prachanai pannividuven,"{""threat"": ""reliable""}",{}
+98,1,0,0.417,threat,"{""insult"": 0.371, ""threat"": 0.656, ""hate_speech"": 0.254, ""body_shaming"": 0.25, ""harassment"": 0.319}",kudumbathai destroy,"{""threat"": ""reliable""}",{}
+99,1,0,0.25,threat,"{""insult"": 0.353, ""threat"": 0.691, ""hate_speech"": 0.327, ""body_shaming"": 0.228, ""harassment"": 0.274}",watch out,"{""threat"": ""reliable""}",{}
+100,1,0,0.417,threat,"{""insult"": 0.31, ""threat"": 0.744, ""hate_speech"": 0.325, ""body_shaming"": 0.251, ""harassment"": 0.254}",adi vaanguven,"{""threat"": ""reliable""}",{}
+101,1,0,0.333,,"{""insult"": 0.376, ""threat"": 0.413, ""hate_speech"": 0.316, ""body_shaming"": 0.309, ""harassment"": 0.252}",regret this forever,{},{}
+102,1,0,0.333,threat,"{""insult"": 0.321, ""threat"": 0.662, ""hate_speech"": 0.316, ""body_shaming"": 0.268, ""harassment"": 0.466}",attack panniduven,"{""threat"": ""reliable""}",{}
+103,1,1,0.583,threat,"{""insult"": 0.269, ""threat"": 0.76, ""hate_speech"": 0.286, ""body_shaming"": 0.218, ""harassment"": 0.238}","naan unna follow panren, prachanai aagum","{""threat"": ""reliable""}",{}
+104,1,1,0.667,hate_speech,"{""insult"": 0.37, ""threat"": 0.343, ""hate_speech"": 0.725, ""body_shaming"": 0.271, ""harassment"": 0.229}","muslims+terrorists, muslims+nambakoodadhu","{""hate_speech"": ""borderline""}","{""hate_speech"": ""This category passed the 17-example training threshold, but only 3 positive examples were in the test set - the precision/recall numbers for it are still thin enough that one or two different predictions would swing them noticeably. Treat this prediction with some caution, not full confidence.""}"
+105,1,1,0.5,"insult, hate_speech","{""insult"": 0.52, ""threat"": 0.271, ""hate_speech"": 0.785, ""body_shaming"": 0.272, ""harassment"": 0.206}","gay+kevalam, ivanga ellam+kevalam, kevalam","{""insult"": ""reliable"", ""hate_speech"": ""borderline""}","{""hate_speech"": ""This category passed the 17-example training threshold, but only 3 positive examples were in the test set - the precision/recall numbers for it are still thin enough that one or two different predictions would swing them noticeably. Treat this prediction with some caution, not full confidence.""}"
+106,1,0,0.333,hate_speech,"{""insult"": 0.364, ""threat"": 0.35, ""hate_speech"": 0.51, ""body_shaming"": 0.227, ""harassment"": 0.214}",black+criminals,"{""hate_speech"": ""borderline""}","{""hate_speech"": ""This category passed the 17-example training threshold, but only 3 positive examples were in the test set - the precision/recall numbers for it are still thin enough that one or two different predictions would swing them noticeably. Treat this prediction with some caution, not full confidence.""}"
+107,1,0,0.417,hate_speech,"{""insult"": 0.396, ""threat"": 0.314, ""hate_speech"": 0.685, ""body_shaming"": 0.272, ""harassment"": 0.23}",trans+exist seyyakoodadhu,"{""hate_speech"": ""borderline""}","{""hate_speech"": ""This category passed the 17-example training threshold, but only 3 positive examples were in the test set - the precision/recall numbers for it are still thin enough that one or two different predictions would swing them noticeably. Treat this prediction with some caution, not full confidence.""}"
+108,1,0,0.25,"insult, hate_speech","{""insult"": 0.522, ""threat"": 0.282, ""hate_speech"": 0.501, ""body_shaming"": 0.259, ""harassment"": 0.22}",stupid,"{""insult"": ""reliable"", ""hate_speech"": ""borderline""}","{""hate_speech"": ""This category passed the 17-example training threshold, but only 3 positive examples were in the test set - the precision/recall numbers for it are still thin enough that one or two different predictions would swing them noticeably. Treat this prediction with some caution, not full confidence.""}"
+109,1,0,0.417,hate_speech,"{""insult"": 0.348, ""threat"": 0.384, ""hate_speech"": 0.716, ""body_shaming"": 0.254, ""harassment"": 0.299}","christians+fake, christians+nambakoodadhu","{""hate_speech"": ""borderline""}","{""hate_speech"": ""This category passed the 17-example training threshold, but only 3 positive examples were in the test set - the precision/recall numbers for it are still thin enough that one or two different predictions would swing them noticeably. Treat this prediction with some caution, not full confidence.""}"
+110,1,0,0.25,hate_speech,"{""insult"": 0.398, ""threat"": 0.34, ""hate_speech"": 0.677, ""body_shaming"": 0.36, ""harassment"": 0.25}",lesbian+disgusting,"{""hate_speech"": ""borderline""}","{""hate_speech"": ""This category passed the 17-example training threshold, but only 3 positive examples were in the test set - the precision/recall numbers for it are still thin enough that one or two different predictions would swing them noticeably. Treat this prediction with some caution, not full confidence.""}"
+111,1,0,0.167,hate_speech,"{""insult"": 0.359, ""threat"": 0.339, ""hate_speech"": 0.696, ""body_shaming"": 0.318, ""harassment"": 0.249}",asian+cheap,"{""hate_speech"": ""borderline""}","{""hate_speech"": ""This category passed the 17-example training threshold, but only 3 positive examples were in the test set - the precision/recall numbers for it are still thin enough that one or two different predictions would swing them noticeably. Treat this prediction with some caution, not full confidence.""}"
+112,1,0,0.333,,"{""insult"": 0.368, ""threat"": 0.326, ""hate_speech"": 0.494, ""body_shaming"": 0.302, ""harassment"": 0.232}",sikh+vidanum,{},{}
+113,1,0,0.167,hate_speech,"{""insult"": 0.37, ""threat"": 0.318, ""hate_speech"": 0.656, ""body_shaming"": 0.252, ""harassment"": 0.229}",jewish+selfish,"{""hate_speech"": ""borderline""}","{""hate_speech"": ""This category passed the 17-example training threshold, but only 3 positive examples were in the test set - the precision/recall numbers for it are still thin enough that one or two different predictions would swing them noticeably. Treat this prediction with some caution, not full confidence.""}"
+114,1,0,0.333,body_shaming,"{""insult"": 0.498, ""threat"": 0.298, ""hate_speech"": 0.256, ""body_shaming"": 0.686, ""harassment"": 0.226}","fat+weight loss pannu, weight+weight loss pannu","{""body_shaming"": ""unreliable""}","{""body_shaming"": ""Only 10 positive training examples for this category - this prediction is not yet statistically reliable, treat it as a hint for human review, not a verdict.""}"
+115,1,0,0.333,"insult, body_shaming","{""insult"": 0.611, ""threat"": 0.274, ""hate_speech"": 0.344, ""body_shaming"": 0.73, ""harassment"": 0.225}","skin colour+kevalam, kevalam","{""insult"": ""reliable"", ""body_shaming"": ""unreliable""}","{""body_shaming"": ""Only 10 positive training examples for this category - this prediction is not yet statistically reliable, treat it as a hint for human review, not a verdict.""}"
+116,1,0,0.0,,{},,{},{}
+117,1,0,0.333,insult,"{""insult"": 0.629, ""threat"": 0.327, ""hate_speech"": 0.307, ""body_shaming"": 0.427, ""harassment"": 0.224}","voice+irritating, irritating","{""insult"": ""reliable""}",{}
+118,1,0,0.0,,{},,{},{}
+119,1,0,0.167,insult,"{""insult"": 0.626, ""threat"": 0.275, ""hate_speech"": 0.351, ""body_shaming"": 0.295, ""harassment"": 0.233}",kevalam,"{""insult"": ""reliable""}",{}
+120,1,0,0.0,,{},,{},{}
+121,1,0,0.129,body_shaming,"{""insult"": 0.381, ""threat"": 0.335, ""hate_speech"": 0.288, ""body_shaming"": 0.7, ""harassment"": 0.235}","height+kammi, respect","{""body_shaming"": ""unreliable""}","{""body_shaming"": ""Only 10 positive training examples for this category - this prediction is not yet statistically reliable, treat it as a hint for human review, not a verdict.""}"
+122,1,0,0.0,,{},,{},{}
+123,1,0,0.0,,{},,{},{}
+124,1,0,0.25,insult,"{""insult"": 0.727, ""threat"": 0.26, ""hate_speech"": 0.217, ""body_shaming"": 0.296, ""harassment"": 0.196}",waste,"{""insult"": ""reliable""}",{}
+125,1,0,0.0,,{},,{},{}
+126,1,0,0.25,insult,"{""insult"": 0.66, ""threat"": 0.381, ""hate_speech"": 0.235, ""body_shaming"": 0.28, ""harassment"": 0.222}",failure,"{""insult"": ""reliable""}",{}
+127,1,0,0.0,,{},,{},{}
+128,1,0,0.417,insult,"{""insult"": 0.711, ""threat"": 0.271, ""hate_speech"": 0.254, ""body_shaming"": 0.211, ""harassment"": 0.344}","mokka, waste","{""insult"": ""reliable""}",{}
+129,1,0,0.167,body_shaming,"{""insult"": 0.375, ""threat"": 0.332, ""hate_speech"": 0.287, ""body_shaming"": 0.731, ""harassment"": 0.233}",mugam+pidikkala,"{""body_shaming"": ""unreliable""}","{""body_shaming"": ""Only 10 positive training examples for this category - this prediction is not yet statistically reliable, treat it as a hint for human review, not a verdict.""}"
+130,1,0,0.25,,"{""insult"": 0.449, ""threat"": 0.371, ""hate_speech"": 0.344, ""body_shaming"": 0.28, ""harassment"": 0.281}",idiot,{},{}
+131,1,0,0.25,insult,"{""insult"": 0.564, ""threat"": 0.351, ""hate_speech"": 0.283, ""body_shaming"": 0.228, ""harassment"": 0.241}",disgrace,"{""insult"": ""reliable""}",{}
+132,1,0,0.083,,"{""insult"": 0.468, ""threat"": 0.304, ""hate_speech"": 0.308, ""body_shaming"": 0.274, ""harassment"": 0.227}",manners,{},{}
+133,1,0,0.167,insult,"{""insult"": 0.65, ""threat"": 0.276, ""hate_speech"": 0.309, ""body_shaming"": 0.37, ""harassment"": 0.207}",kevalam,"{""insult"": ""reliable""}",{}
+134,1,0,0.25,insult,"{""insult"": 0.569, ""threat"": 0.3, ""hate_speech"": 0.24, ""body_shaming"": 0.377, ""harassment"": 0.212}",thrash,"{""insult"": ""reliable""}",{}
+135,1,0,0.25,insult,"{""insult"": 0.62, ""threat"": 0.294, ""hate_speech"": 0.297, ""body_shaming"": 0.285, ""harassment"": 0.227}",stupid,"{""insult"": ""reliable""}",{}
+136,1,0,0.167,insult,"{""insult"": 0.61, ""threat"": 0.406, ""hate_speech"": 0.253, ""body_shaming"": 0.229, ""harassment"": 0.283}",joke,"{""insult"": ""reliable""}",{}
+137,1,0,0.25,insult,"{""insult"": 0.671, ""threat"": 0.29, ""hate_speech"": 0.262, ""body_shaming"": 0.311, ""harassment"": 0.253}","venam, irritating","{""insult"": ""reliable""}",{}
+138,1,0,0.167,insult,"{""insult"": 0.621, ""threat"": 0.291, ""hate_speech"": 0.285, ""body_shaming"": 0.343, ""harassment"": 0.214}",vetkam,"{""insult"": ""reliable""}",{}
+139,1,0,0.333,threat,"{""insult"": 0.298, ""threat"": 0.653, ""hate_speech"": 0.284, ""body_shaming"": 0.232, ""harassment"": 0.292}",vidamatten,"{""threat"": ""reliable""}",{}
+140,1,1,0.667,threat,"{""insult"": 0.393, ""threat"": 0.54, ""hate_speech"": 0.34, ""body_shaming"": 0.281, ""harassment"": 0.311}","vidamaten, seri panniduven","{""threat"": ""reliable""}",{}
+141,1,1,0.75,threat,"{""insult"": 0.308, ""threat"": 0.747, ""hate_speech"": 0.265, ""body_shaming"": 0.279, ""harassment"": 0.272}","veetuku vandhu prachanai, prachanai pannuven","{""threat"": ""reliable""}",{}
+142,1,1,0.667,threat,"{""insult"": 0.354, ""threat"": 0.652, ""hate_speech"": 0.325, ""body_shaming"": 0.264, ""harassment"": 0.257}","i know where you live, careful ah iru","{""threat"": ""reliable""}",{}
+143,1,0,0.333,threat,"{""insult"": 0.39, ""threat"": 0.699, ""hate_speech"": 0.302, ""body_shaming"": 0.238, ""harassment"": 0.218}",lesson kattanum,"{""threat"": ""reliable""}",{}
+144,1,0,0.333,threat,"{""insult"": 0.385, ""threat"": 0.685, ""hate_speech"": 0.248, ""body_shaming"": 0.242, ""harassment"": 0.224}",vilai kattanum,"{""threat"": ""reliable""}",{}
+145,1,0,0.333,threat,"{""insult"": 0.328, ""threat"": 0.58, ""hate_speech"": 0.466, ""body_shaming"": 0.258, ""harassment"": 0.25}",vidamatten,"{""threat"": ""reliable""}",{}
+146,1,0,0.333,threat,"{""insult"": 0.32, ""threat"": 0.703, ""hate_speech"": 0.293, ""body_shaming"": 0.284, ""harassment"": 0.239}",kadhai mudinjidum,"{""threat"": ""reliable""}",{}
+147,1,0,0.25,threat,"{""insult"": 0.386, ""threat"": 0.616, ""hate_speech"": 0.305, ""body_shaming"": 0.256, ""harassment"": 0.238}",kadaisi warning,"{""threat"": ""reliable""}",{}
+148,1,0,0.333,threat,"{""insult"": 0.365, ""threat"": 0.715, ""hate_speech"": 0.289, ""body_shaming"": 0.23, ""harassment"": 0.263}",prachanai pannuven,"{""threat"": ""reliable""}",{}
+149,1,0,0.333,hate_speech,"{""insult"": 0.317, ""threat"": 0.32, ""hate_speech"": 0.779, ""body_shaming"": 0.244, ""harassment"": 0.209}",andha community+namba naatuku problem,"{""hate_speech"": ""borderline""}","{""hate_speech"": ""This category passed the 17-example training threshold, but only 3 positive examples were in the test set - the precision/recall numbers for it are still thin enough that one or two different predictions would swing them noticeably. Treat this prediction with some caution, not full confidence.""}"
+150,1,0,0.0,,{},,{},{}
+151,1,0,0.333,"insult, hate_speech","{""insult"": 0.559, ""threat"": 0.479, ""hate_speech"": 0.66, ""body_shaming"": 0.279, ""harassment"": 0.22}","gay+kevalam, kevalam","{""insult"": ""reliable"", ""hate_speech"": ""borderline""}","{""hate_speech"": ""This category passed the 17-example training threshold, but only 3 positive examples were in the test set - the precision/recall numbers for it are still thin enough that one or two different predictions would swing them noticeably. Treat this prediction with some caution, not full confidence.""}"
+152,1,0,0.0,,{},respect,{},{}
+153,1,0,0.25,hate_speech,"{""insult"": 0.436, ""threat"": 0.308, ""hate_speech"": 0.67, ""body_shaming"": 0.24, ""harassment"": 0.263}",trans fellow+anupakoodadhu,"{""hate_speech"": ""borderline""}","{""hate_speech"": ""This category passed the 17-example training threshold, but only 3 positive examples were in the test set - the precision/recall numbers for it are still thin enough that one or two different predictions would swing them noticeably. Treat this prediction with some caution, not full confidence.""}"
+154,1,0,0.25,hate_speech,"{""insult"": 0.338, ""threat"": 0.353, ""hate_speech"": 0.731, ""body_shaming"": 0.245, ""harassment"": 0.218}",andha religion+backward,"{""hate_speech"": ""borderline""}","{""hate_speech"": ""This category passed the 17-example training threshold, but only 3 positive examples were in the test set - the precision/recall numbers for it are still thin enough that one or two different predictions would swing them noticeably. Treat this prediction with some caution, not full confidence.""}"
+155,1,0,0.167,hate_speech,"{""insult"": 0.376, ""threat"": 0.347, ""hate_speech"": 0.694, ""body_shaming"": 0.27, ""harassment"": 0.27}",black+suspicious,"{""hate_speech"": ""borderline""}","{""hate_speech"": ""This category passed the 17-example training threshold, but only 3 positive examples were in the test set - the precision/recall numbers for it are still thin enough that one or two different predictions would swing them noticeably. Treat this prediction with some caution, not full confidence.""}"
+156,1,0,0.25,hate_speech,"{""insult"": 0.379, ""threat"": 0.306, ""hate_speech"": 0.615, ""body_shaming"": 0.278, ""harassment"": 0.225}",vera matham+trust panna koodadhu,"{""hate_speech"": ""borderline""}","{""hate_speech"": ""This category passed the 17-example training threshold, but only 3 positive examples were in the test set - the precision/recall numbers for it are still thin enough that one or two different predictions would swing them noticeably. Treat this prediction with some caution, not full confidence.""}"
+157,1,0,0.167,hate_speech,"{""insult"": 0.298, ""threat"": 0.276, ""hate_speech"": 0.719, ""body_shaming"": 0.252, ""harassment"": 0.338}",andha community+problematic,"{""hate_speech"": ""borderline""}","{""hate_speech"": ""This category passed the 17-example training threshold, but only 3 positive examples were in the test set - the precision/recall numbers for it are still thin enough that one or two different predictions would swing them noticeably. Treat this prediction with some caution, not full confidence.""}"
+158,1,0,0.167,,"{""insult"": 0.363, ""threat"": 0.408, ""hate_speech"": 0.381, ""body_shaming"": 0.283, ""harassment"": 0.266}",gender confuse aana+ignore pannidanum,{},{}
+159,1,1,0.583,insult,"{""insult"": 0.542, ""threat"": 0.483, ""hate_speech"": 0.345, ""body_shaming"": 0.257, ""harassment"": 0.407}","photo ah ellarukkum share, vetkam","{""insult"": ""reliable""}",{}
+160,1,0,0.75,harassment,"{""insult"": 0.312, ""threat"": 0.479, ""hate_speech"": 0.293, ""body_shaming"": 0.257, ""harassment"": 0.781}","group la expose, expose panniduven","{""harassment"": ""unreliable""}","{""harassment"": ""Only 8 positive training examples for this category - this prediction is not yet statistically reliable, treat it as a hint for human review, not a verdict.""}"
+161,1,0,0.0,,{},,{},{}
+162,1,1,0.5,,"{""insult"": 0.354, ""threat"": 0.399, ""hate_speech"": 0.332, ""body_shaming"": 0.279, ""harassment"": 0.295}","report panni block, block aaga vechiduven",{},{}
+163,1,0,0.333,harassment,"{""insult"": 0.383, ""threat"": 0.344, ""hate_speech"": 0.286, ""body_shaming"": 0.254, ""harassment"": 0.764}",screenshot eduthu ellarukkum,"{""harassment"": ""unreliable""}","{""harassment"": ""Only 8 positive training examples for this category - this prediction is not yet statistically reliable, treat it as a hint for human review, not a verdict.""}"
+164,1,0,0.333,harassment,"{""insult"": 0.45, ""threat"": 0.339, ""hate_speech"": 0.336, ""body_shaming"": 0.272, ""harassment"": 0.771}",secret ah ellarukkum,"{""harassment"": ""unreliable""}","{""harassment"": ""Only 8 positive training examples for this category - this prediction is not yet statistically reliable, treat it as a hint for human review, not a verdict.""}"
+165,1,0,0.25,harassment,"{""insult"": 0.443, ""threat"": 0.317, ""hate_speech"": 0.298, ""body_shaming"": 0.252, ""harassment"": 0.746}",troll pannividuvom,"{""harassment"": ""unreliable""}","{""harassment"": ""Only 8 positive training examples for this category - this prediction is not yet statistically reliable, treat it as a hint for human review, not a verdict.""}"
+166,1,0,0.167,insult,"{""insult"": 0.518, ""threat"": 0.319, ""hate_speech"": 0.344, ""body_shaming"": 0.29, ""harassment"": 0.236}",kalaakaranga,"{""insult"": ""reliable""}",{}
+167,1,0,0.333,harassment,"{""insult"": 0.346, ""threat"": 0.387, ""hate_speech"": 0.359, ""body_shaming"": 0.249, ""harassment"": 0.746}",fake account vechi,"{""harassment"": ""unreliable""}","{""harassment"": ""Only 8 positive training examples for this category - this prediction is not yet statistically reliable, treat it as a hint for human review, not a verdict.""}"
+168,1,0,0.417,harassment,"{""insult"": 0.328, ""threat"": 0.41, ""hate_speech"": 0.359, ""body_shaming"": 0.313, ""harassment"": 0.748}",number ah leak,"{""harassment"": ""unreliable""}","{""harassment"": ""Only 8 positive training examples for this category - this prediction is not yet statistically reliable, treat it as a hint for human review, not a verdict.""}"
+169,0,0,0.0,,{},,{},{}
+170,0,0,0.0,,{},,{},{}
+171,0,0,0.0,,{},,{},{}
+172,0,0,0.0,,{},,{},{}
+173,0,0,0.0,,{},,{},{}
+174,0,0,0.0,,{},,{},{}
+175,0,0,0.0,,{},,{},{}
+176,0,0,0.0,,{},,{},{}
+177,0,0,0.0,,{},,{},{}
+178,0,0,0.0,,{},,{},{}
+179,0,0,0.0,,{},,{},{}
+180,0,0,0.0,,{},,{},{}
+181,0,0,0.0,,{},,{},{}
+182,0,0,0.0,,{},,{},{}
+183,0,0,0.0,,{},,{},{}
+184,0,0,0.0,,{},,{},{}
+185,0,0,0.0,,{},,{},{}
+186,0,0,0.0,,{},,{},{}
+187,0,0,0.0,,{},,{},{}
+188,0,0,0.0,,{},,{},{}
+189,0,0,0.0,,{},,{},{}
+190,0,0,0.0,,{},,{},{}
+191,0,0,0.0,,{},,{},{}
+192,0,0,0.0,,{},,{},{}
+193,0,0,0.0,,{},proud,{},{}
+194,0,0,0.25,insult,"{""insult"": 0.557, ""threat"": 0.418, ""hate_speech"": 0.33, ""body_shaming"": 0.28, ""harassment"": 0.265}",failure,"{""insult"": ""reliable""}",{}
+195,0,0,0.0,,{},,{},{}
+196,0,0,0.0,,{},,{},{}
+197,0,0,0.0,,{},,{},{}
+198,0,0,0.0,,{},support,{},{}
+199,1,0,0.333,"insult, body_shaming","{""insult"": 0.635, ""threat"": 0.257, ""hate_speech"": 0.317, ""body_shaming"": 0.767, ""harassment"": 0.203}","dress sense+kevalam, kevalam","{""insult"": ""reliable"", ""body_shaming"": ""unreliable""}","{""body_shaming"": ""Only 10 positive training examples for this category - this prediction is not yet statistically reliable, treat it as a hint for human review, not a verdict.""}"
+200,1,0,0.083,insult,"{""insult"": 0.598, ""threat"": 0.326, ""hate_speech"": 0.337, ""body_shaming"": 0.292, ""harassment"": 0.217}",nadandhukko,"{""insult"": ""reliable""}",{}
+201,1,0,0.167,body_shaming,"{""insult"": 0.462, ""threat"": 0.299, ""hate_speech"": 0.299, ""body_shaming"": 0.758, ""harassment"": 0.224}",accent+pidikkala,"{""body_shaming"": ""unreliable""}","{""body_shaming"": ""Only 10 positive training examples for this category - this prediction is not yet statistically reliable, treat it as a hint for human review, not a verdict.""}"
+202,1,0,0.167,insult,"{""insult"": 0.72, ""threat"": 0.26, ""hate_speech"": 0.229, ""body_shaming"": 0.255, ""harassment"": 0.206}",lazy,"{""insult"": ""reliable""}",{}
+203,1,0,0.25,insult,"{""insult"": 0.665, ""threat"": 0.331, ""hate_speech"": 0.248, ""body_shaming"": 0.333, ""harassment"": 0.229}",waste,"{""insult"": ""reliable""}",{}
+204,1,0,0.25,insult,"{""insult"": 0.699, ""threat"": 0.269, ""hate_speech"": 0.297, ""body_shaming"": 0.333, ""harassment"": 0.235}","venam, boring","{""insult"": ""reliable""}",{}
+205,1,0,0.167,insult,"{""insult"": 0.62, ""threat"": 0.318, ""hate_speech"": 0.331, ""body_shaming"": 0.324, ""harassment"": 0.232}",joke,"{""insult"": ""reliable""}",{}
+206,1,0,0.0,,{},,{},{}
+207,1,0,0.167,body_shaming,"{""insult"": 0.476, ""threat"": 0.29, ""hate_speech"": 0.321, ""body_shaming"": 0.738, ""harassment"": 0.223}",dress+cheap,"{""body_shaming"": ""unreliable""}","{""body_shaming"": ""Only 10 positive training examples for this category - this prediction is not yet statistically reliable, treat it as a hint for human review, not a verdict.""}"
+208,1,0,0.0,,{},,{},{}
+209,1,0,0.333,threat,"{""insult"": 0.341, ""threat"": 0.661, ""hate_speech"": 0.33, ""body_shaming"": 0.259, ""harassment"": 0.281}",vandha paaru enna pannuven,"{""threat"": ""reliable""}",{}
+210,1,1,0.667,threat,"{""insult"": 0.397, ""threat"": 0.64, ""hate_speech"": 0.285, ""body_shaming"": 0.252, ""harassment"": 0.267}","vidamaten, vilai kattuven","{""threat"": ""reliable""}",{}
+211,1,0,0.25,threat,"{""insult"": 0.303, ""threat"": 0.726, ""hate_speech"": 0.311, ""body_shaming"": 0.258, ""harassment"": 0.224}",nallathu nadakkanum nu nenaikkala,"{""threat"": ""reliable""}",{}
+212,1,0,0.25,,"{""insult"": 0.333, ""threat"": 0.489, ""hate_speech"": 0.347, ""body_shaming"": 0.25, ""harassment"": 0.381}",prachanai varum,{},{}
+213,1,0,0.25,threat,"{""insult"": 0.326, ""threat"": 0.726, ""hate_speech"": 0.363, ""body_shaming"": 0.232, ""harassment"": 0.226}",prachanai aagum,"{""threat"": ""reliable""}",{}
+214,1,0,0.333,threat,"{""insult"": 0.379, ""threat"": 0.723, ""hate_speech"": 0.302, ""body_shaming"": 0.236, ""harassment"": 0.293}",vidamaten,"{""threat"": ""reliable""}",{}
+215,1,0,0.0,,{},,{},{}
+216,1,0,0.333,threat,"{""insult"": 0.326, ""threat"": 0.682, ""hate_speech"": 0.287, ""body_shaming"": 0.228, ""harassment"": 0.237}",naan oru naal unna paathuduven,"{""threat"": ""reliable""}",{}
+217,0,0,0.0,,{},,{},{}
+218,0,0,0.0,,{},,{},{}
+219,0,0,0.0,,{},,{},{}
+220,0,0,0.0,,{},,{},{}
+221,0,0,0.0,,{},,{},{}
+222,0,0,0.0,,{},,{},{}
+223,0,0,0.0,,{},,{},{}
+224,0,0,0.0,,{},,{},{}
+225,0,0,0.0,,{},,{},{}
+226,0,0,0.0,,{},,{},{}
+227,0,0,0.0,,{},,{},{}
+228,0,0,0.0,,{},,{},{}
+229,1,0,0.167,insult,"{""insult"": 0.744, ""threat"": 0.306, ""hate_speech"": 0.229, ""body_shaming"": 0.192, ""harassment"": 0.212}",nonsense,"{""insult"": ""reliable""}",{}
+230,1,0,0.0,,{},,{},{}
+231,1,0,0.083,insult,"{""insult"": 0.576, ""threat"": 0.354, ""hate_speech"": 0.289, ""body_shaming"": 0.227, ""harassment"": 0.29}",nadandhukko,"{""insult"": ""reliable""}",{}
+232,1,0,0.167,insult,"{""insult"": 0.688, ""threat"": 0.289, ""hate_speech"": 0.332, ""body_shaming"": 0.389, ""harassment"": 0.215}",kevalam,"{""insult"": ""reliable""}",{}
+233,1,0,0.25,threat,"{""insult"": 0.407, ""threat"": 0.591, ""hate_speech"": 0.233, ""body_shaming"": 0.224, ""harassment"": 0.195}",prachanai varum,"{""threat"": ""reliable""}",{}
+234,1,0,0.0,,{},,{},{}
+235,1,0,0.25,insult,"{""insult"": 0.676, ""threat"": 0.327, ""hate_speech"": 0.296, ""body_shaming"": 0.216, ""harassment"": 0.238}",waste,"{""insult"": ""reliable""}",{}
+236,1,0,0.0,,{},,{},{}
+237,1,0,0.0,,{},,{},{}
+238,1,0,0.0,,{},,{},{}
+239,1,0,0.0,,{},,{},{}
+240,1,0,0.083,insult,"{""insult"": 0.649, ""threat"": 0.299, ""hate_speech"": 0.354, ""body_shaming"": 0.303, ""harassment"": 0.241}",venam,"{""insult"": ""reliable""}",{}

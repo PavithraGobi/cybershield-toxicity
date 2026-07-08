@@ -1,0 +1,27 @@
+{
+  "category": "body_shaming",
+  "version": "1.0",
+  "last_updated": "2026-06-18",
+  "appearance_terms": [
+    {"id": "app_001", "term": "weight", "trait_type": "weight", "language": "en", "variants": []},
+    {"id": "app_002", "term": "fat", "trait_type": "weight", "language": "en", "variants": []},
+    {"id": "app_003", "term": "skin colour", "trait_type": "skin_colour", "language": "en", "variants": ["skin color"]},
+    {"id": "app_004", "term": "height", "trait_type": "height", "language": "en", "variants": []},
+    {"id": "app_005", "term": "mugam", "trait_type": "face", "language": "ta", "variants": ["mukham"]},
+    {"id": "app_006", "term": "face", "trait_type": "face", "language": "en", "variants": []},
+    {"id": "app_007", "term": "voice", "trait_type": "other", "language": "en", "variants": []},
+    {"id": "app_008", "term": "dress", "trait_type": "other", "language": "en", "variants": ["dress sense"]},
+    {"id": "app_009", "term": "accent", "trait_type": "other", "language": "en", "variants": []}
+  ],
+  "negative_descriptor_terms": [
+    {"id": "neg_001", "term": "kevalam", "severity": 2, "language": "ta", "variants": ["kevalama"]},
+    {"id": "neg_002", "term": "ugly", "severity": 3, "language": "en", "variants": []},
+    {"id": "neg_003", "term": "kammi", "severity": 2, "language": "ta", "variants": []},
+    {"id": "neg_004", "term": "cheap", "severity": 2, "language": "en", "variants": []},
+    {"id": "neg_005", "term": "disgusting", "severity": 3, "language": "en", "variants": []},
+    {"id": "neg_006", "term": "irritating", "severity": 2, "language": "en", "variants": []},
+    {"id": "neg_007", "term": "pidikkala", "severity": 2, "language": "ta", "variants": ["pidikkadhu"]},
+    {"id": "neg_008", "term": "lose weight", "severity": 2, "language": "en", "variants": ["weight loss pannu"]}
+  ],
+  "co_occurrence_window_tokens": 6
+}

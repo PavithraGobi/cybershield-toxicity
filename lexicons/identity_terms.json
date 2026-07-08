@@ -1,0 +1,26 @@
+{
+  "category": "identity_terms",
+  "version": "1.0",
+  "last_updated": "2026-06-18",
+  "entries": [
+    {"id": "id_001", "term": "muslim", "identity_type": "religion", "language": "en", "variants": ["muslims"]},
+    {"id": "id_002", "term": "christian", "identity_type": "religion", "language": "en", "variants": ["christians"]},
+    {"id": "id_003", "term": "hindu", "identity_type": "religion", "language": "en", "variants": ["hindus"]},
+    {"id": "id_004", "term": "sikh", "identity_type": "religion", "language": "en", "variants": ["sikhs"]},
+    {"id": "id_005", "term": "jewish", "identity_type": "religion", "language": "en", "variants": ["jew", "jews"]},
+    {"id": "id_006", "term": "atheist", "identity_type": "religion", "language": "en", "variants": []},
+    {"id": "id_007", "term": "buddhist", "identity_type": "religion", "language": "en", "variants": []},
+    {"id": "id_008", "term": "gay", "identity_type": "sexuality", "language": "en", "variants": ["gays"]},
+    {"id": "id_009", "term": "lesbian", "identity_type": "sexuality", "language": "en", "variants": ["lesbians"]},
+    {"id": "id_010", "term": "bisexual", "identity_type": "sexuality", "language": "en", "variants": []},
+    {"id": "id_011", "term": "trans", "identity_type": "gender", "language": "en", "variants": ["transgender"]},
+    {"id": "id_012", "term": "black", "identity_type": "race", "language": "en", "variants": []},
+    {"id": "id_013", "term": "white", "identity_type": "race", "language": "en", "variants": []},
+    {"id": "id_014", "term": "asian", "identity_type": "race", "language": "en", "variants": []},
+    {"id": "id_015", "term": "latino", "identity_type": "race", "language": "en", "variants": ["latina"]},
+    {"id": "id_016", "term": "caste", "identity_type": "caste", "language": "en", "variants": []},
+    {"id": "id_017", "term": "matham", "identity_type": "religion", "language": "ta", "variants": ["religion"]},
+    {"id": "id_018", "term": "gender", "identity_type": "gender", "language": "en", "variants": []}
+  ],
+  "linked_neutral_pattern_ref": "core/bias_rules.py:NEUTRAL_IDENTITY_PATTERNS"
+}

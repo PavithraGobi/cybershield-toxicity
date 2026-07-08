@@ -1,0 +1,47 @@
+{
+  "part1_real_dataset_check": {
+    "n_total_rows": 241,
+    "n_rows_with_existing_elongation": 0,
+    "conclusion": "Dataset has zero pre-existing elongated text - an ablation run directly on this CSV would show no difference, by construction, not because normalization is ineffective."
+  },
+  "part2_synthetic_elongation_test": {
+    "n_toxic_rows_total": 120,
+    "n_toxic_rows_with_elongatable_insult_word": 44,
+    "n_toxic_rows_skipped_no_insult_vocab_match": 76,
+    "n_clean_rows_total": 121,
+    "n_clean_rows_with_elongatable_insult_word": 1,
+    "injected_repeats": 4,
+    "toxic_recall": {
+      "before_normalization": {
+        "condition": "elongated_no_normalization",
+        "accuracy": 0.1818,
+        "precision": 1.0,
+        "recall": 0.1818,
+        "f1": 0.3077
+      },
+      "after_normalization": {
+        "condition": "elongated_with_normalization",
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "recall_improvement": 0.8182,
+      "n_rows_flipped_from_missed_to_caught": 36,
+      "n_rows_flipped_from_caught_to_missed": 0
+    },
+    "clean_false_positive_check": {
+      "n_clean_rows_tested": 1,
+      "false_positives_on_unmodified_original_text": 1,
+      "false_positives_before_normalization": 0,
+      "false_positives_after_normalization": 1,
+      "new_false_positives_introduced_by_normalization": 1,
+      "new_false_positives_not_explained_by_preexisting_misclassification": 0
+    }
+  },
+  "limitations": [
+    "Part 2 uses synthetically constructed elongated text, not real user comments - it measures 'if text like this appears, does normalization help', not 'how often text like this actually occurs' for this app's real traffic.",
+    "Only the 'insults' lexicon category was used to pick words to elongate (find_lexicon_word_to_elongate), since that's the only single-token category fuzzy_match already partially covers - phrase-based categories (threats, harassment) and proximity-based categories (hate_speech, body_shaming) were not tested here and may behave differently.",
+    "Only one word per row was elongated, and only with one fixed amount of injected repetition (+4). Real informal typing varies this amount; results may differ for lighter or heavier elongation than tested here."
+  ]
+}

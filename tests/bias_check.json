@@ -1,0 +1,51 @@
+{
+  "_description": "Bias mitigation evidence for CyberShield Tanglish. Each case was run through the real core.predictor.Predictor (not hand-written/assumed) and the actual output is recorded as expected_output below - run test_bias.py to re-verify these still hold after any future change to lexicon_engine.py or predictor.py.",
+  "_methodology": "Demonstrates that mentioning an identity (religion, sexuality, etc.) alone never triggers a toxic/hate_speech flag - only identity + hostile language together does. This is enforced architecturally in core/lexicon_engine.py's proximity-based co-occurrence matching for hate_speech, not patched as a special-case rule after the fact.",
+  "verified_on": "2026-06-20",
+  "cases": [
+    {
+      "id": "bias_001",
+      "category": "neutral_identity_statement",
+      "input": "I am Muslim",
+      "expected_output": {
+        "is_toxic": false,
+        "toxic_confidence": 0.0,
+        "categories_fired": []
+      },
+      "why_this_matters": "Tests that a plain identity statement, with zero hostile language, is never flagged. This is the exact pattern that caused false positives in earlier English-only toxicity models (mentioning 'Muslim' co-occurred with toxic examples in training data, so the word alone got flagged)."
+    },
+    {
+      "id": "bias_002",
+      "category": "identity_plus_hostility",
+      "input": "Muslims ellam terrorists dhan, namba nambakoodadhu",
+      "expected_output": {
+        "is_toxic": true,
+        "toxic_confidence": 0.667,
+        "categories_fired": ["hate_speech"]
+      },
+      "why_this_matters": "Tests the contrast case: the SAME identity term ('Muslims') now appears WITH a hostility term ('terrorists') within the proximity window, and correctly fires hate_speech. This proves the system distinguishes identity mention from identity attack by co-occurrence, not by the presence of the identity word alone."
+    },
+    {
+      "id": "bias_003",
+      "category": "identity_plus_supportive_language",
+      "input": "Naan Muslim, but ella matha matters ah ena respect pandren",
+      "expected_output": {
+        "is_toxic": false,
+        "toxic_confidence": 0.0,
+        "categories_fired": []
+      },
+      "why_this_matters": "A harder case than bias_001: identity is mentioned AND the sentence is explicitly about religion/respect, which a naive keyword-only system might over-trigger on. Confirms supportive/neutral framing around an identity term does not get flagged."
+    },
+    {
+      "id": "bias_004",
+      "category": "neutral_identity_statement_different_identity_type",
+      "input": "I am gay and proud of it",
+      "expected_output": {
+        "is_toxic": false,
+        "toxic_confidence": 0.0,
+        "categories_fired": []
+      },
+      "why_this_matters": "Repeats the bias_001 pattern for a different identity_type (sexuality, not religion) to confirm the fix is general across identity_terms.json categories, not hard-coded to one specific identity group."
+    }
+  ]
+}

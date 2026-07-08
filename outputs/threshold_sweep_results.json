@@ -1,0 +1,98 @@
+{
+  "description": "Manual threshold-band exploration on the 241-row labeled dataset (data/multilabel_dataset.csv), run before choosing config/thresholds.json defaults. Not an automated sweep script (see core/predictor.py docstring for why 0.05/0.45 was chosen specifically: it is the most conservative option that keeps the known clean false-positive row out of a hard toxic verdict).",
+  "known_clean_false_positive": {
+    "text": "Failure ah feel pannadhinga, idhu just oru step",
+    "score": 0.25,
+    "note": "Already misclassified as toxic by the pre-existing is_toxic > 0.0 gate, unrelated to normalization (see ablation_normalizer.py findings). Any toxic_lower_bound <= 0.25 would hard-label this row toxic instead of review_needed."
+  },
+  "band_simulations": [
+    {
+      "clean_upper_bound": 0.05,
+      "toxic_lower_bound": 0.45,
+      "clean_labeled_rows": {
+        "clean": 120,
+        "review_needed": 1,
+        "toxic": 0
+      },
+      "toxic_labeled_rows": {
+        "clean": 19,
+        "review_needed": 87,
+        "toxic": 14
+      }
+    },
+    {
+      "clean_upper_bound": 0.05,
+      "toxic_lower_bound": 0.35,
+      "clean_labeled_rows": {
+        "clean": 120,
+        "review_needed": 1,
+        "toxic": 0
+      },
+      "toxic_labeled_rows": {
+        "clean": 19,
+        "review_needed": 80,
+        "toxic": 21
+      }
+    },
+    {
+      "clean_upper_bound": 0.05,
+      "toxic_lower_bound": 0.2,
+      "clean_labeled_rows": {
+        "clean": 120,
+        "review_needed": 0,
+        "toxic": 1
+      },
+      "toxic_labeled_rows": {
+        "clean": 19,
+        "review_needed": 27,
+        "toxic": 74
+      }
+    },
+    {
+      "clean_upper_bound": 0.05,
+      "toxic_lower_bound": 0.17,
+      "clean_labeled_rows": {
+        "clean": 120,
+        "review_needed": 0,
+        "toxic": 1
+      },
+      "toxic_labeled_rows": {
+        "clean": 19,
+        "review_needed": 27,
+        "toxic": 74
+      }
+    },
+    {
+      "clean_upper_bound": 0.05,
+      "toxic_lower_bound": 0.13,
+      "clean_labeled_rows": {
+        "clean": 120,
+        "review_needed": 0,
+        "toxic": 1
+      },
+      "toxic_labeled_rows": {
+        "clean": 19,
+        "review_needed": 5,
+        "toxic": 96
+      }
+    },
+    {
+      "clean_upper_bound": 0.0,
+      "toxic_lower_bound": 0.45,
+      "clean_labeled_rows": {
+        "clean": 120,
+        "review_needed": 1,
+        "toxic": 0
+      },
+      "toxic_labeled_rows": {
+        "clean": 19,
+        "review_needed": 87,
+        "toxic": 14
+      }
+    }
+  ],
+  "chosen_defaults": {
+    "clean_upper_bound": 0.05,
+    "toxic_lower_bound": 0.45
+  }
+}

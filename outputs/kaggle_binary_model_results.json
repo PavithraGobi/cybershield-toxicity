@@ -1,0 +1,130 @@
+{
+  "description": "Standalone binary toxic/clean model trained on the merged Kaggle+hand-built dataset. NOT wired into core/predictor.py or any live app code - artifacts saved to models_kaggle_binary/, deliberately separate from models/ (the live Task 1/Task 2 pipeline's directory).",
+  "dataset": {
+    "path": "/home/claude/work/cyberbully_v2/cyberbully_project_final/scripts/../data/exploratory_merged_kaggle.csv",
+    "n_total": 1231,
+    "n_hand_built": 241,
+    "n_kaggle": 990
+  },
+  "1_random_split_mixed_sources": {
+    "n": 247,
+    "accuracy": 0.8178,
+    "precision": 0.86,
+    "recall": 0.735,
+    "f1": 0.7926,
+    "confusion_matrix": {
+      "labels": [
+        "clean(0)",
+        "toxic(1)"
+      ],
+      "matrix": [
+        [
+          116,
+          14
+        ],
+        [
+          31,
+          86
+        ]
+      ]
+    }
+  },
+  "2a_same_source_hand_built": {
+    "n": 49,
+    "accuracy": 0.8163,
+    "precision": 0.8261,
+    "recall": 0.7917,
+    "f1": 0.8085,
+    "confusion_matrix": {
+      "labels": [
+        "clean(0)",
+        "toxic(1)"
+      ],
+      "matrix": [
+        [
+          21,
+          4
+        ],
+        [
+          5,
+          19
+        ]
+      ]
+    }
+  },
+  "2b_same_source_kaggle": {
+    "n": 198,
+    "accuracy": 0.8333,
+    "precision": 0.8831,
+    "recall": 0.7391,
+    "f1": 0.8047,
+    "confusion_matrix": {
+      "labels": [
+        "clean(0)",
+        "toxic(1)"
+      ],
+      "matrix": [
+        [
+          97,
+          9
+        ],
+        [
+          24,
+          68
+        ]
+      ]
+    }
+  },
+  "3a_cross_source_kaggle_to_hand_built": {
+    "n": 241,
+    "accuracy": 0.6556,
+    "precision": 0.7606,
+    "recall": 0.45,
+    "f1": 0.5654,
+    "confusion_matrix": {
+      "labels": [
+        "clean(0)",
+        "toxic(1)"
+      ],
+      "matrix": [
+        [
+          104,
+          17
+        ],
+        [
+          66,
+          54
+        ]
+      ]
+    }
+  },
+  "3b_cross_source_hand_built_to_kaggle": {
+    "n": 990,
+    "accuracy": 0.5737,
+    "precision": 0.5345,
+    "recall": 0.671,
+    "f1": 0.595,
+    "confusion_matrix": {
+      "labels": [
+        "clean(0)",
+        "toxic(1)"
+      ],
+      "matrix": [
+        [
+          258,
+          270
+        ],
+        [
+          152,
+          310
+        ]
+      ]
+    }
+  },
+  "interpretation": "If 3a (kaggle->hand_built) is notably weaker than 2a (hand_built same-source), that confirms this model's apparent skill comes largely from learning Kaggle's heavily-explicit-profanity vocabulary rather than general toxicity detection - it would mean the model does not transfer well to the politer-register toxicity the hand-built set (and this project's UI/demos) represent. Read 3a/3b before trusting the random-split number in section 1, which mixes both sources and can look deceptively strong on its own.",
+  "final_model_artifacts": {
+    "tfidf": "/home/claude/work/cyberbully_v2/cyberbully_project_final/scripts/../models_kaggle_binary/tfidf_binary.pkl",
+    "model": "/home/claude/work/cyberbully_v2/cyberbully_project_final/scripts/../models_kaggle_binary/binary_toxic_model.pkl",
+    "trained_on": "all 1231 rows, no held-out split (the splits above exist to measure generalization, not to decide what ships)"
+  }
+}

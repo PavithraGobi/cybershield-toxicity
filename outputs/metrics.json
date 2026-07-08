@@ -1,0 +1,496 @@
+{
+  "generated_at": "2026-06-21T12:51:17+00:00",
+  "evaluation_scope": "full_dataset",
+  "dataset": {
+    "n_total_rows": 241,
+    "n_toxic_rows": 120
+  },
+  "overall_metrics": {
+    "accuracy": 0.98,
+    "precision": 0.9788,
+    "recall": 0.8835,
+    "f1": 0.9266
+  },
+  "per_category_metrics": {
+    "insult": {
+      "n_rows": 120,
+      "n_positive": 46,
+      "accuracy": 0.9667,
+      "precision": 0.9565,
+      "recall": 0.9565,
+      "f1": 0.9565,
+      "confusion_matrix": {
+        "true_negative": 72,
+        "false_positive": 2,
+        "false_negative": 2,
+        "true_positive": 44
+      }
+    },
+    "threat": {
+      "n_rows": 120,
+      "n_positive": 28,
+      "accuracy": 0.9833,
+      "precision": 1.0,
+      "recall": 0.9286,
+      "f1": 0.963,
+      "confusion_matrix": {
+        "true_negative": 92,
+        "false_positive": 0,
+        "false_negative": 2,
+        "true_positive": 26
+      }
+    },
+    "hate_speech": {
+      "n_rows": 120,
+      "n_positive": 17,
+      "accuracy": 0.975,
+      "precision": 0.9375,
+      "recall": 0.8824,
+      "f1": 0.9091,
+      "confusion_matrix": {
+        "true_negative": 102,
+        "false_positive": 1,
+        "false_negative": 2,
+        "true_positive": 15
+      }
+    },
+    "body_shaming": {
+      "n_rows": 120,
+      "n_positive": 10,
+      "accuracy": 0.9917,
+      "precision": 1.0,
+      "recall": 0.9,
+      "f1": 0.9474,
+      "confusion_matrix": {
+        "true_negative": 110,
+        "false_positive": 0,
+        "false_negative": 1,
+        "true_positive": 9
+      }
+    },
+    "harassment": {
+      "n_rows": 120,
+      "n_positive": 8,
+      "accuracy": 0.9833,
+      "precision": 1.0,
+      "recall": 0.75,
+      "f1": 0.8571,
+      "confusion_matrix": {
+        "true_negative": 112,
+        "false_positive": 0,
+        "false_negative": 2,
+        "true_positive": 6
+      }
+    }
+  },
+  "tanglish_metrics": {
+    "overall": {
+      "accuracy": 0.98,
+      "precision": 0.9788,
+      "recall": 0.8835,
+      "f1": 0.9266
+    },
+    "categories": {
+      "insult": {
+        "n_rows": 120,
+        "n_positive": 46,
+        "accuracy": 0.9667,
+        "precision": 0.9565,
+        "recall": 0.9565,
+        "f1": 0.9565,
+        "confusion_matrix": {
+          "true_negative": 72,
+          "false_positive": 2,
+          "false_negative": 2,
+          "true_positive": 44
+        }
+      },
+      "threat": {
+        "n_rows": 120,
+        "n_positive": 28,
+        "accuracy": 0.9833,
+        "precision": 1.0,
+        "recall": 0.9286,
+        "f1": 0.963,
+        "confusion_matrix": {
+          "true_negative": 92,
+          "false_positive": 0,
+          "false_negative": 2,
+          "true_positive": 26
+        }
+      },
+      "hate_speech": {
+        "n_rows": 120,
+        "n_positive": 17,
+        "accuracy": 0.975,
+        "precision": 0.9375,
+        "recall": 0.8824,
+        "f1": 0.9091,
+        "confusion_matrix": {
+          "true_negative": 102,
+          "false_positive": 1,
+          "false_negative": 2,
+          "true_positive": 15
+        }
+      },
+      "body_shaming": {
+        "n_rows": 120,
+        "n_positive": 10,
+        "accuracy": 0.9917,
+        "precision": 1.0,
+        "recall": 0.9,
+        "f1": 0.9474,
+        "confusion_matrix": {
+          "true_negative": 110,
+          "false_positive": 0,
+          "false_negative": 1,
+          "true_positive": 9
+        }
+      },
+      "harassment": {
+        "n_rows": 120,
+        "n_positive": 8,
+        "accuracy": 0.9833,
+        "precision": 1.0,
+        "recall": 0.75,
+        "f1": 0.8571,
+        "confusion_matrix": {
+          "true_negative": 112,
+          "false_positive": 0,
+          "false_negative": 2,
+          "true_positive": 6
+        }
+      }
+    },
+    "label": "Tanglish metrics (fallback: entire dataset)",
+    "n_rows_in_slice": 120
+  },
+  "model_comparison": {
+    "logistic_regression": {
+      "model_name": "logistic_regression",
+      "evaluation_scope": "full_dataset",
+      "status": "evaluated",
+      "macro_f1": 0.9266,
+      "categories": {
+        "insult": {
+          "status": "evaluated",
+          "accuracy": 0.9667,
+          "precision": 0.9565,
+          "recall": 0.9565,
+          "f1": 0.9565,
+          "support": 120,
+          "confusion_matrix": {
+            "true_negative": 72,
+            "false_positive": 2,
+            "false_negative": 2,
+            "true_positive": 44
+          }
+        },
+        "threat": {
+          "status": "evaluated",
+          "accuracy": 0.9833,
+          "precision": 1.0,
+          "recall": 0.9286,
+          "f1": 0.963,
+          "support": 120,
+          "confusion_matrix": {
+            "true_negative": 92,
+            "false_positive": 0,
+            "false_negative": 2,
+            "true_positive": 26
+          }
+        },
+        "hate_speech": {
+          "status": "evaluated",
+          "accuracy": 0.975,
+          "precision": 0.9375,
+          "recall": 0.8824,
+          "f1": 0.9091,
+          "support": 120,
+          "confusion_matrix": {
+            "true_negative": 102,
+            "false_positive": 1,
+            "false_negative": 2,
+            "true_positive": 15
+          }
+        },
+        "body_shaming": {
+          "status": "evaluated",
+          "accuracy": 0.9917,
+          "precision": 1.0,
+          "recall": 0.9,
+          "f1": 0.9474,
+          "support": 120,
+          "confusion_matrix": {
+            "true_negative": 110,
+            "false_positive": 0,
+            "false_negative": 1,
+            "true_positive": 9
+          }
+        },
+        "harassment": {
+          "status": "evaluated",
+          "accuracy": 0.9833,
+          "precision": 1.0,
+          "recall": 0.75,
+          "f1": 0.8571,
+          "support": 120,
+          "confusion_matrix": {
+            "true_negative": 112,
+            "false_positive": 0,
+            "false_negative": 2,
+            "true_positive": 6
+          }
+        }
+      }
+    },
+    "linear_svm": {
+      "model_name": "linear_svm",
+      "evaluation_scope": "full_dataset",
+      "status": "artifact_not_found",
+      "macro_f1": null,
+      "categories": {
+        "insult": {
+          "status": "artifact_not_found",
+          "accuracy": null,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "support": 120,
+          "confusion_matrix": null
+        },
+        "threat": {
+          "status": "artifact_not_found",
+          "accuracy": null,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "support": 120,
+          "confusion_matrix": null
+        },
+        "hate_speech": {
+          "status": "artifact_not_found",
+          "accuracy": null,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "support": 120,
+          "confusion_matrix": null
+        },
+        "body_shaming": {
+          "status": "artifact_not_found",
+          "accuracy": null,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "support": 120,
+          "confusion_matrix": null
+        },
+        "harassment": {
+          "status": "artifact_not_found",
+          "accuracy": null,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "support": 120,
+          "confusion_matrix": null
+        }
+      }
+    },
+    "naive_bayes": {
+      "model_name": "naive_bayes",
+      "evaluation_scope": "full_dataset",
+      "status": "artifact_not_found",
+      "macro_f1": null,
+      "categories": {
+        "insult": {
+          "status": "artifact_not_found",
+          "accuracy": null,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "support": 120,
+          "confusion_matrix": null
+        },
+        "threat": {
+          "status": "artifact_not_found",
+          "accuracy": null,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "support": 120,
+          "confusion_matrix": null
+        },
+        "hate_speech": {
+          "status": "artifact_not_found",
+          "accuracy": null,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "support": 120,
+          "confusion_matrix": null
+        },
+        "body_shaming": {
+          "status": "artifact_not_found",
+          "accuracy": null,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "support": 120,
+          "confusion_matrix": null
+        },
+        "harassment": {
+          "status": "artifact_not_found",
+          "accuracy": null,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "support": 120,
+          "confusion_matrix": null
+        }
+      }
+    }
+  },
+  "model_ranking": [
+    {
+      "model_name": "logistic_regression",
+      "macro_f1": 0.9266,
+      "status": "evaluated"
+    },
+    {
+      "model_name": "linear_svm",
+      "macro_f1": null,
+      "status": "artifact_not_found"
+    },
+    {
+      "model_name": "naive_bayes",
+      "macro_f1": null,
+      "status": "artifact_not_found"
+    }
+  ],
+  "best_model": {
+    "model_name": "logistic_regression",
+    "macro_f1": 0.9266,
+    "status": "evaluated"
+  },
+  "calibration": {
+    "insult": {
+      "bins": [
+        {
+          "bin_range": "[0.2, 0.4)",
+          "mean_predicted": 0.3855,
+          "actual_fraction": 0.0,
+          "n_samples": 7
+        },
+        {
+          "bin_range": "[0.4, 0.6)",
+          "mean_predicted": 0.4736,
+          "actual_fraction": 0.3846,
+          "n_samples": 13
+        },
+        {
+          "bin_range": "[0.6, 0.8)",
+          "mean_predicted": 0.6434,
+          "actual_fraction": 1.0,
+          "n_samples": 4
+        }
+      ],
+      "n_test_positives": 9,
+      "n_test_total": 24,
+      "interpretation": "Only 9 positive examples in the held-out test set - this calibration curve is built from too little data to trust as a real measurement of whether confidence scores are accurate. Treat any pattern below as a hint at best, not a finding, regardless of how smooth or skewed it looks.",
+      "low_sample_warning": true
+    },
+    "threat": {
+      "bins": [
+        {
+          "bin_range": "[0.2, 0.4)",
+          "mean_predicted": 0.3479,
+          "actual_fraction": 0.0,
+          "n_samples": 14
+        },
+        {
+          "bin_range": "[0.4, 0.6)",
+          "mean_predicted": 0.4804,
+          "actual_fraction": 0.5,
+          "n_samples": 8
+        },
+        {
+          "bin_range": "[0.6, 0.8)",
+          "mean_predicted": 0.6277,
+          "actual_fraction": 1.0,
+          "n_samples": 2
+        }
+      ],
+      "n_test_positives": 6,
+      "n_test_total": 24,
+      "interpretation": "Only 6 positive examples in the held-out test set - this calibration curve is built from too little data to trust as a real measurement of whether confidence scores are accurate. Treat any pattern below as a hint at best, not a finding, regardless of how smooth or skewed it looks.",
+      "low_sample_warning": true
+    },
+    "hate_speech": {
+      "bins": [
+        {
+          "bin_range": "[0.2, 0.4)",
+          "mean_predicted": 0.3227,
+          "actual_fraction": 0.0455,
+          "n_samples": 22
+        },
+        {
+          "bin_range": "[0.4, 0.6)",
+          "mean_predicted": 0.502,
+          "actual_fraction": 1.0,
+          "n_samples": 2
+        }
+      ],
+      "n_test_positives": 3,
+      "n_test_total": 24,
+      "interpretation": "Only 3 positive examples in the held-out test set - this calibration curve is built from too little data to trust as a real measurement of whether confidence scores are accurate. Treat any pattern below as a hint at best, not a finding, regardless of how smooth or skewed it looks.",
+      "low_sample_warning": true
+    },
+    "body_shaming": {
+      "bins": [
+        {
+          "bin_range": "[0.2, 0.4)",
+          "mean_predicted": 0.2974,
+          "actual_fraction": 0.0,
+          "n_samples": 21
+        },
+        {
+          "bin_range": "[0.4, 0.6)",
+          "mean_predicted": 0.4402,
+          "actual_fraction": 0.5,
+          "n_samples": 2
+        },
+        {
+          "bin_range": "[0.6, 0.8)",
+          "mean_predicted": 0.6003,
+          "actual_fraction": 1.0,
+          "n_samples": 1
+        }
+      ],
+      "n_test_positives": 2,
+      "n_test_total": 24,
+      "interpretation": "Only 2 positive examples in the held-out test set - this calibration curve is built from too little data to trust as a real measurement of whether confidence scores are accurate. Treat any pattern below as a hint at best, not a finding, regardless of how smooth or skewed it looks.",
+      "low_sample_warning": true
+    },
+    "harassment": {
+      "bins": [
+        {
+          "bin_range": "[0.2, 0.4)",
+          "mean_predicted": 0.2567,
+          "actual_fraction": 0.0455,
+          "n_samples": 22
+        },
+        {
+          "bin_range": "[0.4, 0.6)",
+          "mean_predicted": 0.4361,
+          "actual_fraction": 0.5,
+          "n_samples": 2
+        }
+      ],
+      "n_test_positives": 2,
+      "n_test_total": 24,
+      "interpretation": "Only 2 positive examples in the held-out test set - this calibration curve is built from too little data to trust as a real measurement of whether confidence scores are accurate. Treat any pattern below as a hint at best, not a finding, regardless of how smooth or skewed it looks.",
+      "low_sample_warning": true
+    }
+  }
+}

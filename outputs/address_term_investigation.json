@@ -1,0 +1,18 @@
+{
+  "investigation": "Item 6.3 (core/normalizer.py extension) - address-term canonicalization",
+  "hypothesis_tested": "Spec section 6.2 suggested a small static dict mapping address-term phonetic variants ('dei'/'dey'/'deii' -> 'da') as the next normalization step, by analogy to the elongation-collapsing work already done. This file records the actual search for evidence supporting that hypothesis before building anything.",
+  "method": [
+    "Searched every lexicon file's 'variants' lists (all 7 files in lexicons/) for the literal strings 'da', 'dei', 'dey', 'deii', 'di', 'le' as either a canonical term or a listed variant.",
+    "Separately extracted all (canonical, variant) pairs across all 7 files (107 total) and characterized the edit pattern between each pair, looking for any recurring transformation rule - not just the specific address-term example - that repeats across multiple, otherwise-unrelated entries."
+  ],
+  "findings": {
+    "address_term_search": "Zero matches anywhere in any lexicon file, as canonical term or variant. The specific pattern named in the spec is not present in this project's actual data.",
+    "cross_cutting_pattern_found": "English singular/plural (e.g. hindu/hindus, gay/gays, christian/christians, terrorist/terrorists) - 14 of 107 variant pairs follow this pattern. This is a grammatical-number phenomenon, not Tanglish phonetic spelling variation, and normalize() should not collapse it, since singular vs. plural changes sentence meaning (relevant to hate_speech's group-reference proximity matching) in a way elongated spelling does not."
+  },
+  "decision": "Did not build an address-term canonicalization dict. Building one would mean inventing vocabulary not grounded in this project's actual lexicon data, which contradicts the normalization layer's purpose (generalizing patterns already repeating across hand-written variants lists, not introducing new terms speculatively).",
+  "shortform_expansion_status": "Also not built, for a related reason: 'u' -> 'you' style English shortform expansion was never claimed to exist in this data and would need its own evidence-gathering pass against real Tanglish comments before being worth building - not assumed useful by analogy to standard English texting shorthand.",
+  "related_files": [
+    "core/normalizer.py - the elongation-collapsing function that WAS built and verified (see core/ablation_normalizer.py)",
+    "README.md - Future Work item 2 documents this finding in context"
+  ]
+}

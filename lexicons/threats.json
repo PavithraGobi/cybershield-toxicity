@@ -1,0 +1,30 @@
+{
+  "category": "threats",
+  "version": "1.0",
+  "last_updated": "2026-06-18",
+  "entries": [
+    {"id": "thr_001", "phrase_template": "kollividuven", "placeholders": [], "language": "ta", "severity": 5, "match_window_tokens": 3, "variants": ["kolliduven", "kollividuvein", "kolliduvein"]},
+    {"id": "thr_002", "phrase_template": "adichiduven", "placeholders": [], "language": "ta", "severity": 5, "match_window_tokens": 3, "variants": ["adi vaanguven", "adi vanguven"]},
+    {"id": "thr_003", "phrase_template": "i will hurt you", "placeholders": [], "language": "en", "severity": 5, "match_window_tokens": 4, "variants": ["i will hurt"]},
+    {"id": "thr_004", "phrase_template": "i will kill you", "placeholders": [], "language": "en", "severity": 5, "match_window_tokens": 4, "variants": ["i will kill"]},
+    {"id": "thr_005", "phrase_template": "veetuku vandhu prachanai", "placeholders": [], "language": "ta", "severity": 5, "match_window_tokens": 5, "variants": ["veetuku vandhu problem"]},
+    {"id": "thr_006", "phrase_template": "kudumbathai destroy", "placeholders": [], "language": "ta", "severity": 5, "match_window_tokens": 4, "variants": []},
+    {"id": "thr_007", "phrase_template": "naan unna vidamaten", "placeholders": [], "language": "ta", "severity": 4, "match_window_tokens": 4, "variants": ["vidamatten", "vidamaten"]},
+    {"id": "thr_008", "phrase_template": "you will regret this", "placeholders": [], "language": "en", "severity": 4, "match_window_tokens": 4, "variants": ["regret this forever"]},
+    {"id": "thr_009", "phrase_template": "naan unna follow panren", "placeholders": [], "language": "ta", "severity": 4, "match_window_tokens": 4, "variants": []},
+    {"id": "thr_010", "phrase_template": "i know where you live", "placeholders": [], "language": "en", "severity": 5, "match_window_tokens": 5, "variants": []},
+    {"id": "thr_011", "phrase_template": "vilai kattuven", "placeholders": [], "language": "ta", "severity": 4, "match_window_tokens": 3, "variants": ["vilai kattanum"]},
+    {"id": "thr_012", "phrase_template": "lesson kattanum", "placeholders": [], "language": "ta", "severity": 4, "match_window_tokens": 3, "variants": []},
+    {"id": "thr_013", "phrase_template": "careful ah iru", "placeholders": [], "language": "ta", "severity": 3, "match_window_tokens": 3, "variants": ["careful ah irundhuko"]},
+    {"id": "thr_014", "phrase_template": "watch out", "placeholders": [], "language": "en", "severity": 3, "match_window_tokens": 2, "variants": []},
+    {"id": "thr_015", "phrase_template": "prachanai pannuven", "placeholders": [], "language": "ta", "severity": 4, "match_window_tokens": 3, "variants": ["prachanai pannividuven"]},
+    {"id": "thr_016", "phrase_template": "seri panniduven", "placeholders": [], "language": "ta", "severity": 4, "match_window_tokens": 3, "variants": []},
+    {"id": "thr_017", "phrase_template": "attack panniduven", "placeholders": [], "language": "ta", "severity": 4, "match_window_tokens": 3, "variants": ["attack panren"]},
+    {"id": "thr_018", "phrase_template": "kadhai mudinjidum", "placeholders": [], "language": "ta", "severity": 4, "match_window_tokens": 3, "variants": []},
+    {"id": "thr_019", "phrase_template": "kadaisi warning", "placeholders": [], "language": "ta", "severity": 3, "match_window_tokens": 3, "variants": ["final warning"]},
+    {"id": "thr_020", "phrase_template": "yarukkum nallathu nadakkadhu", "placeholders": [], "language": "ta", "severity": 3, "match_window_tokens": 4, "variants": ["nallathu nadakkanum nu nenaikkala"]},
+    {"id": "thr_021", "phrase_template": "vandha paaru enna pannuven", "placeholders": [], "language": "ta", "severity": 4, "match_window_tokens": 4, "variants": []},
+    {"id": "thr_022", "phrase_template": "prachanai varum", "placeholders": [], "language": "ta", "severity": 3, "match_window_tokens": 3, "variants": ["prachanai aagum"]},
+    {"id": "thr_023", "phrase_template": "naan oru naal unna paathuduven", "placeholders": [], "language": "ta", "severity": 4, "match_window_tokens": 5, "variants": []}
+  ]
+}

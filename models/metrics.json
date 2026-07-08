@@ -1,0 +1,141 @@
+{
+  "n_toxic_rows": 120,
+  "min_reliable_positives_threshold": 15,
+  "categories": {
+    "insult": {
+      "n_positive_total": 46,
+      "n_positive_pct_of_toxic": 38.3,
+      "test_set_size": 24,
+      "test_set_positives": 9,
+      "precision": 0.875,
+      "recall": 0.7778,
+      "f1": 0.8235,
+      "confusion_matrix": [
+        [
+          14,
+          1
+        ],
+        [
+          2,
+          7
+        ]
+      ],
+      "confusion_matrix_labels": [
+        "true_negative",
+        "false_positive",
+        "false_negative",
+        "true_positive"
+      ],
+      "reliable": true,
+      "model_path": "models/task2_insult_model.pkl"
+    },
+    "threat": {
+      "n_positive_total": 28,
+      "n_positive_pct_of_toxic": 23.3,
+      "test_set_size": 24,
+      "test_set_positives": 6,
+      "precision": 1.0,
+      "recall": 0.6667,
+      "f1": 0.8,
+      "confusion_matrix": [
+        [
+          18,
+          0
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "confusion_matrix_labels": [
+        "true_negative",
+        "false_positive",
+        "false_negative",
+        "true_positive"
+      ],
+      "reliable": true,
+      "model_path": "models/task2_threat_model.pkl"
+    },
+    "hate_speech": {
+      "n_positive_total": 17,
+      "n_positive_pct_of_toxic": 14.2,
+      "test_set_size": 24,
+      "test_set_positives": 3,
+      "precision": 1.0,
+      "recall": 0.3333,
+      "f1": 0.5,
+      "confusion_matrix": [
+        [
+          21,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "confusion_matrix_labels": [
+        "true_negative",
+        "false_positive",
+        "false_negative",
+        "true_positive"
+      ],
+      "reliable": true,
+      "model_path": "models/task2_hate_speech_model.pkl"
+    },
+    "body_shaming": {
+      "n_positive_total": 10,
+      "n_positive_pct_of_toxic": 8.3,
+      "test_set_size": 24,
+      "test_set_positives": 2,
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1": 0.6667,
+      "confusion_matrix": [
+        [
+          22,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "confusion_matrix_labels": [
+        "true_negative",
+        "false_positive",
+        "false_negative",
+        "true_positive"
+      ],
+      "reliable": false,
+      "model_path": "models/task2_body_shaming_model.pkl"
+    },
+    "harassment": {
+      "n_positive_total": 8,
+      "n_positive_pct_of_toxic": 6.7,
+      "test_set_size": 24,
+      "test_set_positives": 2,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "confusion_matrix": [
+        [
+          22,
+          0
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "confusion_matrix_labels": [
+        "true_negative",
+        "false_positive",
+        "false_negative",
+        "true_positive"
+      ],
+      "reliable": false,
+      "model_path": "models/task2_harassment_model.pkl"
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "category": "supportive_words",
+  "version": "1.0",
+  "last_updated": "2026-06-18",
+  "entries": [
+    {"id": "sup_001", "term": "super", "canonical_root": "super", "language": "en", "boost_weight": 0.3, "variants": ["semma super"]},
+    {"id": "sup_002", "term": "semma nalla", "canonical_root": "nalla", "language": "ta", "boost_weight": 0.3, "variants": ["nalla irukku"]},
+    {"id": "sup_003", "term": "well done", "canonical_root": "well done", "language": "en", "boost_weight": 0.4, "variants": []},
+    {"id": "sup_004", "term": "proud", "canonical_root": "proud", "language": "en", "boost_weight": 0.4, "variants": ["proud ah irukku"]},
+    {"id": "sup_005", "term": "thanks", "canonical_root": "thanks", "language": "en", "boost_weight": 0.3, "variants": ["thank you", "nandri", "mikka nandri"]},
+    {"id": "sup_006", "term": "vaazhthukkal", "canonical_root": "vaazhthukkal", "language": "ta", "boost_weight": 0.4, "variants": ["vaazhthu"]},
+    {"id": "sup_007", "term": "congratulations", "canonical_root": "congratulations", "language": "en", "boost_weight": 0.4, "variants": ["congrats"]},
+    {"id": "sup_008", "term": "amazing", "canonical_root": "amazing", "language": "en", "boost_weight": 0.3, "variants": []},
+    {"id": "sup_009", "term": "helpful", "canonical_root": "helpful", "language": "en", "boost_weight": 0.3, "variants": []},
+    {"id": "sup_010", "term": "all the best", "canonical_root": "all the best", "language": "en", "boost_weight": 0.3, "variants": []},
+    {"id": "sup_011", "term": "great work", "canonical_root": "great work", "language": "en", "boost_weight": 0.4, "variants": []},
+    {"id": "sup_012", "term": "don't worry", "canonical_root": "dont worry", "language": "en", "boost_weight": 0.3, "variants": ["dont worry"]},
+    {"id": "sup_013", "term": "respect", "canonical_root": "respect", "language": "en", "boost_weight": 0.3, "variants": ["respect pandren"]},
+    {"id": "sup_014", "term": "support", "canonical_root": "support", "language": "en", "boost_weight": 0.3, "variants": ["support pandrom"]},
+    {"id": "sup_015", "term": "kind", "canonical_root": "kind", "language": "en", "boost_weight": 0.3, "variants": []}
+  ]
+}
