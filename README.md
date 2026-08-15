@@ -140,9 +140,11 @@ are hand-curated term and phrase lists with hand-written severity
 scores and variant spellings — not derived from an external corpus.
 
 A separate public Tanglish dataset (`archive.zip` / `merged.csv`, 990
-rows, binary `bully`/`non bully` labeled, source: Kaggle) was also
-collected during this project but is **not integrated into model
-training**. Confirmed by inspection: nothing in `core/` reads this
+rows, binary `bully`/`non bully` labeled) was also collected during
+this project but is **not integrated into model training**. Source:
+["Cyberbullying Dataset Tanglish"](https://www.kaggle.com/datasets/mrchamp/cyberbullying-dataset-tanglish)
+by Kaggle user mrchamp. (License terms should be re-checked on the
+Kaggle page before any redistribution of this file.) Confirmed by inspection: nothing in `core/` reads this
 file, and `module13_annotation.py`'s own input path points elsewhere.
 An exploratory merge script (`scripts/merge_kaggle_data.py`) exists to
 let you inspect what a combined dataset would actually contain — it

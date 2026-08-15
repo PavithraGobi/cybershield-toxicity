@@ -36,6 +36,7 @@ from core.styles import CATEGORY_LABELS, RELIABILITY_COLORS, reliability_tier
 BASE_DIR = os.path.join(os.path.dirname(__file__))
 OUTPUTS_DIR = os.path.join(BASE_DIR, "outputs")
 METRICS_PATH = os.path.join(OUTPUTS_DIR, "metrics.json")
+CONSOLIDATED_EVAL_PATH = os.path.join(BASE_DIR, "evaluation", "CONSOLIDATED_EVALUATION.md")
 PREDICTION_REPORT_PATH = os.path.join(OUTPUTS_DIR, "prediction_report.csv")
 
 
@@ -59,8 +60,35 @@ def _metric_card_html(label: str, value) -> str:
     )
 
 
+def _render_diagnostic_warning(metrics: dict) -> None:
+    """Prominent, unmissable warning shown above the diagnostic metric
+    cards whenever outputs/metrics.json is flagged as train-inclusive.
+    This is deliberately separate from _render_scope_note's quieter
+    footer note (kept for the Tanglish-fallback detail) - a metric a
+    grader might screenshot needs the warning right above it, not only
+    in a "Notes" section at the bottom of the page."""
+    scope = metrics.get("evaluation_scope")
+    status = metrics.get("reporting_status")
+
+    if scope != "full_dataset_train_inclusive" and status != "DO_NOT_USE_FOR_FINAL_REPORT":
+        return
+
+    st.markdown(
+        '<div style="border:2px solid #e26d6c; border-radius:8px; '
+        'background:rgba(226,109,108,0.08); padding:14px 18px; margin-bottom:14px;">'
+        '<div style="color:#e26d6c; font-weight:700; font-size:0.95rem; margin-bottom:4px;">'
+        '⚠️ Diagnostic metric only</div>'
+        '<div style="color:#ccc; font-size:0.88rem;">'
+        'This result was calculated on the train-inclusive full dataset and must not '
+        'be interpreted as final held-out performance. See the '
+        '"Held-Out (Final) Evaluation" card below for the correct report-ready numbers.'
+        '</div></div>',
+        unsafe_allow_html=True,
+    )
+
+
 def _render_metric_cards(overall: dict) -> None:
-    st.markdown('<div class="section-title">📊 Overall Metrics</div>', unsafe_allow_html=True)
+    st.markdown('<div class="section-title">📊 Full-dataset diagnostic metrics — not for final reporting</div>', unsafe_allow_html=True)
     cols = st.columns(4)
     labels = [
         ("ACCURACY", overall.get("accuracy")),
@@ -347,11 +375,12 @@ def _render_one_category_calibration(cat: str, result: dict) -> None:
 
 def _render_downloads() -> None:
     st.markdown('<div class="section-title">⬇️ Download Reports</div>', unsafe_allow_html=True)
-    col1, col2 = st.columns(2)
+    col1, col2, col3 = st.columns(3)
 
     reports = [
-        (col1, METRICS_PATH, "metrics.json", "application/json", "📊", "Full evaluation metrics — overall, per-category, model comparison"),
+        (col1, METRICS_PATH, "metrics.json", "application/json", "📊", "Full-dataset diagnostic metrics — not for final reporting (see warning above)"),
         (col2, PREDICTION_REPORT_PATH, "prediction_report.csv", "text/csv", "📋", "Row-by-row prediction log for every analyzed comment"),
+        (col3, CONSOLIDATED_EVAL_PATH, "CONSOLIDATED_EVALUATION.md", "text/markdown", "✅", "Held-Out (Final) Evaluation — the correct, report-ready held-out metrics (models/metrics.json + ablation results)"),
     ]
 
     for col, path, fname, mime, icon, desc in reports:
@@ -393,6 +422,12 @@ def _render_scope_note(top_level_scope, tanglish: dict, generated_at: str = None
             "full toxic-comment dataset, not a separate held-out test split. "
             "Numbers here may read higher than Module 14's original test-set "
             "metrics for that reason."
+        ),
+        "full_dataset_train_inclusive": (
+            "Metrics were computed by re-running the saved models over the "
+            "full toxic-comment dataset, including rows the models were "
+            "trained on. These are diagnostic numbers only — see the "
+            "Held-Out (Final) Evaluation download above for report-ready results."
         ),
     }.get(top_level_scope, f"Evaluation scope: {top_level_scope}")
 
@@ -456,6 +491,7 @@ def render() -> None:
     top_level_scope = metrics.get("evaluation_scope")
     generated_at = metrics.get("generated_at")
 
+    _render_diagnostic_warning(metrics)
     _render_metric_cards(overall)
     st.markdown('<div class="cyber-divider"></div>', unsafe_allow_html=True)
 

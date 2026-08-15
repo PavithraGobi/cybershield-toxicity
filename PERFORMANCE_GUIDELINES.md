@@ -117,6 +117,18 @@ train/test split. The real, already-deployed `Predictor` class
 identical 20% test split, so both conditions are compared on exactly
 the same held-out comments.
 
+**What "toxic" means in this experiment:** the lexicon gate here is
+the **raw lexicon score** (`toxic_confidence > 0.0`), evaluated
+independently of the production three-band verdict policy
+(`clean` / `review_needed` / `toxic` from `config/thresholds.json`).
+This experiment asks *"does the lexicon gate, by itself, separate
+toxic from clean better than a plain ML baseline?"* — it does not
+measure the stricter `is_toxic` auto-flag decision surfaced in the
+live app, which is deliberately tuned to route most borderline and
+unreliable-category cases to human review rather than auto-flag them.
+The two policies answer different questions; this table is about
+detection power, not auto-flagging safety.
+
 **Result (random_state=42, 49 test rows: 24 toxic / 25 clean):**
 
 | Condition | Accuracy | Precision | Recall | F1 |

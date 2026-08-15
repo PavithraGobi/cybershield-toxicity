@@ -1,6 +1,6 @@
 {
   "generated_at": "2026-06-21T12:51:17+00:00",
-  "evaluation_scope": "full_dataset",
+  "evaluation_scope": "full_dataset_train_inclusive",
   "dataset": {
     "n_total_rows": 241,
     "n_toxic_rows": 120
@@ -492,5 +492,6 @@
       "interpretation": "Only 2 positive examples in the held-out test set - this calibration curve is built from too little data to trust as a real measurement of whether confidence scores are accurate. Treat any pattern below as a hint at best, not a finding, regardless of how smooth or skewed it looks.",
       "low_sample_warning": true
     }
-  }
+  },
+  "reporting_status": "DO_NOT_USE_FOR_FINAL_REPORT"
 }

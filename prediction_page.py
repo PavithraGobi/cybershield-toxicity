@@ -82,6 +82,7 @@ def _record_history(text: str, result: dict) -> None:
 
 def render(pipeline) -> None:
     st.markdown('<div class="section-title">🔍 Analyze a Comment</div>', unsafe_allow_html=True)
+    st.caption("Academic prototype — not an autonomous production moderation system.")
     left, right = st.columns([3, 2])
 
     with left:

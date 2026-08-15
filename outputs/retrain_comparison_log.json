@@ -1,0 +1,100 @@
+{
+  "runs": [
+    {
+      "n_train_pool": 192,
+      "n_frozen_test": 49,
+      "results": {
+        "insult": {
+          "n_positive_train": 38,
+          "n_positive_test": 8,
+          "precision": 0.625,
+          "recall": 0.625,
+          "f1": 0.625,
+          "confusion_matrix": [
+            [
+              13,
+              3
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          "reliable": true
+        },
+        "threat": {
+          "n_positive_train": 22,
+          "n_positive_test": 6,
+          "precision": 1.0,
+          "recall": 0.8333,
+          "f1": 0.9091,
+          "confusion_matrix": [
+            [
+              18,
+              0
+            ],
+            [
+              1,
+              5
+            ]
+          ],
+          "reliable": true
+        },
+        "hate_speech": {
+          "n_positive_train": 11,
+          "n_positive_test": 6,
+          "precision": 1.0,
+          "recall": 0.3333,
+          "f1": 0.5,
+          "confusion_matrix": [
+            [
+              18,
+              0
+            ],
+            [
+              4,
+              2
+            ]
+          ],
+          "reliable": false
+        },
+        "body_shaming": {
+          "n_positive_train": 6,
+          "n_positive_test": 4,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "confusion_matrix": [
+            [
+              20,
+              0
+            ],
+            [
+              4,
+              0
+            ]
+          ],
+          "reliable": false
+        },
+        "harassment": {
+          "n_positive_train": 7,
+          "n_positive_test": 1,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "confusion_matrix": [
+            [
+              23,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "reliable": false
+        }
+      }
+    }
+  ]
+}

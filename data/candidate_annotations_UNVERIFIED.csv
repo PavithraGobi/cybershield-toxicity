@@ -1,0 +1,32 @@
+comment_text,is_toxic,insult,threat,hate_speech,body_shaming,harassment,annotator_note
+"Nee eppovume weight pathi pesuvaa, konjam vera topic paaru",1,0,0,0,1,0,SYNTHETIC - needs human review
+"Un kaalu romba thin ah irukku, jean potta weird ah paakum",1,0,0,0,1,0,SYNTHETIC - needs human review
+"Semma kalar mattama irukka, sun screen use pannu da",1,0,0,0,1,0,SYNTHETIC - backhanded/indirect - needs human review
+"Un hair style paatha nagachi varudhu, salon poi seri pannu",1,1,0,0,1,0,SYNTHETIC - needs human review
+"Adha size la irundha dress edhuku potta, konjam yosichu vaangu",1,0,0,0,1,0,SYNTHETIC - indirect body comment - needs human review
+"Un friend evlo slim ah irukka, nee paaru unna",1,0,0,0,1,0,SYNTHETIC - comparison framing - needs human review
+"Health ku nallathu illa nu solren, konjam weight kammi pannu da mokka mாdhiri",1,1,0,0,1,0,SYNTHETIC - fake concern framing - needs human review
+"Un mugam la pimples paatha pesanum nu thonala",1,1,0,0,1,0,SYNTHETIC - needs human review
+"Camera la un size paaka romba different ah varudhu",1,0,0,0,1,0,SYNTHETIC - needs human review
+"Nee ivlo short ah irundha stage la yaarum kavanikanum",1,1,0,0,1,0,SYNTHETIC - needs human review
+"Ivlo fat ah irundhum gym poradhu nu solra, nambala",1,1,0,0,1,0,SYNTHETIC - sarcasm - needs human review
+"Un skin oil ah irukku, konjam wash pannu vekkama pesama",1,1,0,0,1,0,SYNTHETIC - needs human review
+"Nee slim ah than irukka aana face ah paatha vera mathiri",1,0,0,0,1,0,SYNTHETIC - needs human review
+"Bro un stomach paaru, semma out ah varudhu shirt la",1,0,0,0,1,0,SYNTHETIC - needs human review
+"Un nose shape ah paatha konjam operation pannikanum polirukku",1,1,0,0,1,0,SYNTHETIC - needs human review
+"Naan unga address theriyum, night la vandhu paakalama nu irukken",1,0,0,0,0,1,SYNTHETIC - implied surveillance no direct threat - needs human review
+"Solla koodathu nu sonna aana ella friends kittayum sollividuven",1,0,0,0,0,1,SYNTHETIC - blackmail/exposure - needs human review
+"Innum eppovume message pandringa da, ivlo solli ninaikala",1,0,0,0,0,1,SYNTHETIC - repeated unwanted contact - needs human review
+"Un location share pannitu irukken nu therinjukoinga, careful ah irunga",1,0,0,0,0,1,SYNTHETIC - implied stalking - needs human review
+"Un old photos ah edukka vachurukken, venumna ellarukkum anupuven",1,0,0,0,0,1,SYNTHETIC - needs human review
+"Naan un every move ah paathukitu than irukken ippo",1,0,0,0,0,1,SYNTHETIC - stalking framing - needs human review
+"Un family kum ellam sollividuven idha pathi, wait pannu",1,0,0,0,0,1,SYNTHETIC - exposure threat to family - needs human review
+"Block panna try pannu, vera account la vandhu pesuven",1,0,0,0,0,1,SYNTHETIC - persistence after blocking - needs human review
+"Un chat screenshots ah group la potta enna aagum theriyuma",1,0,0,0,0,1,SYNTHETIC - needs human review
+"Naan un office kum varen, appa sollamale therinjikoluvanga",1,1,0,0,0,1,SYNTHETIC - overlaps threat/harassment - needs human review
+"Un dress size ah paathu solren, nee ivlo weight vachurukka nu therinja",0,0,0,0,0,0,SYNTHETIC hard-negative - mentions body neutrally/concern - needs human review
+"Doctor sonnaru weight konjam kammi pannunga nu, adhan nenachen",0,0,0,0,0,0,SYNTHETIC hard-negative - neutral health advice - needs human review
+"Un address ah confirm pannunga, courier anுppanum",0,0,0,0,0,0,SYNTHETIC hard-negative - neutral address request - needs human review
+"Un number save panniten, next meeting ku call pannuren",0,0,0,0,0,0,SYNTHETIC hard-negative - neutral contact mention - needs human review
+"Skin care routine follow pannuringala, un skin nalla glow aayidichu",0,0,0,0,0,0,SYNTHETIC hard-negative - positive appearance comment - needs human review
+"Weight loss journey pathi konjam tips sollunga pls",0,0,0,0,0,0,SYNTHETIC hard-negative - self-directed neutral request - needs human review

@@ -50,7 +50,7 @@ from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.linear_model import LogisticRegression
 from sklearn.metrics import precision_score, recall_score, f1_score, accuracy_score
 
-from core.predictor import Predictor
+from core.predictor import Predictor, TOXIC_GATE_THRESHOLD
 
 BASE_DIR = os.path.join(os.path.dirname(__file__), "..")
 DATA_PATH = os.path.join(BASE_DIR, "data", "multilabel_dataset.csv")
@@ -94,12 +94,22 @@ def run_lexicon_gate(test_texts: list) -> list:
     from core.predictor, not reimplemented, so this ablation tests
     the actual production code path, not a stand-in approximation
     of it that could silently drift from what predictor.py really
-    does."""
+    does.
+
+    Uses toxic_confidence (the raw overall_lexicon_score) compared
+    against TOXIC_GATE_THRESHOLD (0.0), NOT result["is_toxic"].
+    is_toxic now reflects the separate, deliberately conservative
+    3-band verdict policy (clean/review_needed/toxic) added after
+    this ablation was written, and answers a different question
+    ("should this be auto-flagged without human review?") than what
+    this ablation is testing ("does the lexicon gate separate
+    toxic from clean at all, vs. a plain ML baseline?"). Using
+    is_toxic here would conflate those two policies."""
     predictor = Predictor()
     predictions = []
     for text in test_texts:
         result = predictor.predict(text)
-        predictions.append(int(result["is_toxic"]))
+        predictions.append(int(result["toxic_confidence"] > TOXIC_GATE_THRESHOLD))
     return predictions
 
 

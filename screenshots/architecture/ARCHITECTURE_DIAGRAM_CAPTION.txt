@@ -1,0 +1,78 @@
+Figure Title
+------------
+Figure 1: CyberShield Tanglish — System Architecture (Live Prediction
+Pipeline, Training/Evaluation Flow, and Exploratory Kaggle Branch)
+
+
+One-Paragraph Explanation
+--------------------------
+The diagram traces input text through the live prediction pipeline
+exactly as implemented: normalizer.py collapses elongated characters,
+lexicon_engine.py applies four independent matching strategies (exact,
+fuzzy, phrase, proximity) to surface rule-based evidence, five separate
+TF-IDF + Logistic Regression classifiers score the categories (insult,
+threat, hate_speech, body_shaming, harassment), and predictor.py's
+hybrid verdict engine combines both signal types into one of three
+verdicts — clean, toxic, or review_needed. From there, explainability.py
+attaches matched evidence and reasoning, rag_engine.py generates a
+grounded natural-language explanation by looking up matching sections
+in the project's own Markdown documentation (not an external LLM or
+vector database), and the result flows to review_queue.py,
+export_reports.py, and the Streamlit multi-page application. A separate
+panel shows the training/evaluation flow: the 241-row hand-built
+multilabel_dataset.csv is split into a 192-row frozen_train_pool.csv
+and a 49-row frozen_test_set.csv, used respectively to train the five
+classifiers and to evaluate them without leakage. A third, visually
+isolated panel shows the 990-row Kaggle dataset ("Cyberbullying Dataset
+Tanglish" by mrchamp) and the standalone binary model trained on it —
+explicitly marked as an exploratory experiment not used by the live
+application, consistent with the project's documented decision not to
+merge incompatible binary and multi-category labels.
+
+
+Report-Ready Caption
+---------------------
+Figure 1 illustrates the CyberShield Tanglish system architecture,
+comprising three logically distinct flows: (i) the live prediction
+pipeline, in which input text is normalized, evaluated by a four-mode
+lexicon engine and five category-specific TF-IDF + Logistic Regression
+classifiers, and resolved into a clean/toxic/review_needed verdict by
+a hybrid verdict engine before being explained and surfaced through a
+Streamlit application; (ii) the training and evaluation flow, based on
+a 241-row hand-built dataset split into a frozen 192-row training pool
+and a 49-row held-out test set; and (iii) an exploratory branch using a
+separate 990-row Kaggle dataset to train a standalone binary
+toxic/clean classifier, kept isolated from the deployed system due to
+its incompatible label granularity.
+
+
+Viva Explanation
+-----------------
+"This diagram is a direct map of the codebase, not an idealized design
+— every box corresponds to an actual file. The left panel is what runs
+when a user submits a comment: normalization, then rule-based lexicon
+matching in four modes, then five independent ML classifiers, combined
+by the hybrid verdict engine into one of three outcomes. I split
+'toxic' into a third review_needed state specifically because two of
+my five categories (body_shaming, harassment) don't have enough
+training examples to trust a confident toxic label — the verdict
+engine downgrades those cases automatically rather than presenting
+false confidence. The middle panel shows how the model was actually
+trained and evaluated: a frozen, content-matched train/test split so
+retraining never accidentally changes what's being measured. The right
+panel is deliberately drawn separate and dashed — I did test whether a
+larger, Kaggle-sourced dataset would help, but its single binary label
+can't produce the five category labels my system needs, so I kept that
+experiment isolated rather than compromising the live model's label
+granularity for row count."
+
+
+Notes on Accuracy
+------------------
+This diagram was generated after inspecting the live repository
+directly (core/*.py filenames, data/*.csv filenames, and
+outputs/ablation_results.json) rather than from memory or the original
+project brief. No modules, APIs, cloud services, or vector databases
+were added that are not present in the code. rag_engine.py is labeled
+per its actual implementation — a regex-based Markdown chunk lookup —
+not as vector RAG or an external LLM call.

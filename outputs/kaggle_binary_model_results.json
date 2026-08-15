@@ -1,7 +1,7 @@
 {
   "description": "Standalone binary toxic/clean model trained on the merged Kaggle+hand-built dataset. NOT wired into core/predictor.py or any live app code - artifacts saved to models_kaggle_binary/, deliberately separate from models/ (the live Task 1/Task 2 pipeline's directory).",
   "dataset": {
-    "path": "/home/claude/work/cyberbully_v2/cyberbully_project_final/scripts/../data/exploratory_merged_kaggle.csv",
+    "path": "data/exploratory_merged_kaggle.csv",
     "n_total": 1231,
     "n_hand_built": 241,
     "n_kaggle": 990
@@ -123,8 +123,9 @@
   },
   "interpretation": "If 3a (kaggle->hand_built) is notably weaker than 2a (hand_built same-source), that confirms this model's apparent skill comes largely from learning Kaggle's heavily-explicit-profanity vocabulary rather than general toxicity detection - it would mean the model does not transfer well to the politer-register toxicity the hand-built set (and this project's UI/demos) represent. Read 3a/3b before trusting the random-split number in section 1, which mixes both sources and can look deceptively strong on its own.",
   "final_model_artifacts": {
-    "tfidf": "/home/claude/work/cyberbully_v2/cyberbully_project_final/scripts/../models_kaggle_binary/tfidf_binary.pkl",
-    "model": "/home/claude/work/cyberbully_v2/cyberbully_project_final/scripts/../models_kaggle_binary/binary_toxic_model.pkl",
+    "tfidf": "models_kaggle_binary/tfidf_binary.pkl",
+    "model": "models_kaggle_binary/binary_toxic_model.pkl",
     "trained_on": "all 1231 rows, no held-out split (the splits above exist to measure generalization, not to decide what ships)"
-  }
+  },
+  "status": "exploratory binary experiment - not used by live app"
 }
