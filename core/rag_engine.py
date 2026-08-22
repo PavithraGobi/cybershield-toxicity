@@ -210,50 +210,48 @@ def build_prompt(category: str, comment_text: str, context: dict) -> list:
     ]
 
 
-OLLAMA_URL = "http://localhost:11434/api/chat"
-DEFAULT_MODEL = "llama3.2"
+import google.generativeai as genai
+
+GEMINI_MODEL = "gemini-3.5-flash-lite"
+DEFAULT_MODEL = GEMINI_MODEL
 
 
 def _call_llm(messages: list, model: str = DEFAULT_MODEL) -> str:
-    """Sends the chat messages to a locally-running Ollama server and
-    returns the generated text. Kept as its own function (separate
-    from explain_category) so the generation backend can be swapped
-    later - e.g. back to a hosted API - by changing only this one
-    function, not the retrieval/chunking logic above it.
+    """Sends the chat messages to the Gemini API and returns the
+    generated text. Kept as its own function (separate from
+    explain_category) so the generation backend can be swapped
+    later by changing only this one function, not the
+    retrieval/chunking logic above it.
 
-    Raises a clear, specific error if Ollama isn't reachable (not
-    installed, not running, or the model wasn't pulled yet), instead
-    of letting a raw ConnectionError surface - explain_category()
-    catches this and shows a graceful fallback in the UI.
+    Raises a clear, specific error if the API key is missing or the
+    call fails, instead of letting a raw exception surface -
+    explain_category() catches this and shows a graceful fallback
+    in the UI.
     """
+    api_key = os.environ.get("GEMINI_API_KEY")
+    if not api_key:
+        raise RuntimeError(
+            "GEMINI_API_KEY not set. Add it as an environment "
+            "variable locally, or in Streamlit Cloud under "
+            "Settings -> Secrets."
+        )
+
     try:
-        response = requests.post(
-            OLLAMA_URL,
-            json={
-                "model": model,
-                "messages": messages,
-                "stream": False,
-                "options": {"temperature": 0.3},
-            },
-            timeout=60,
+        genai.configure(api_key=api_key)
+        system_msg = next(
+            (m["content"] for m in messages if m["role"] == "system"), ""
         )
-    except requests.exceptions.ConnectionError:
-        raise RuntimeError(
-            "Could not reach Ollama at localhost:11434. Is Ollama "
-            "installed and running? (It should start automatically "
-            "after install - try opening a new terminal and running "
-            "'ollama list' to check.)"
+        user_msg = next(
+            (m["content"] for m in messages if m["role"] == "user"), ""
         )
-
-    if response.status_code == 404:
-        raise RuntimeError(
-            f"Model '{model}' not found in Ollama. Pull it first with: "
-            f"ollama pull {model}"
+        gen_model = genai.GenerativeModel(model, system_instruction=system_msg)
+        response = gen_model.generate_content(
+            user_msg,
+            generation_config={"temperature": 0.3},
         )
-    response.raise_for_status()
-
-    data = response.json()
-    return data["message"]["content"].strip()
+        return response.text.strip()
+    except Exception as exc:
+        raise RuntimeError(f"Gemini API call failed: {exc}")
 
 
 def explain_category(
