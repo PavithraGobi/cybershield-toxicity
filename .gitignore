@@ -2,3 +2,8 @@ __pycache__/
 *.pyc
 .venv/
 venv/
+.env
+.env.*
+!.env.example
+.pytest_cache/
+.streamlit/secrets.toml
