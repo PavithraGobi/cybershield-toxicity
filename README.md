@@ -16,6 +16,18 @@ CyberShield Tanglish is an explainable AI safety dashboard for detecting toxic l
 - Includes prediction, explainability, evaluation, and human-review pages
 - Treats the system as a detection and explanation aid, not an automatic punishment system
 
+## Screenshots
+
+![CyberShield home](docs/screenshots/home.png)
+
+![Toxic result](docs/screenshots/toxic-result.png)
+
+![Explainability](docs/screenshots/explainability.png)
+
+![Evaluation dashboard](docs/screenshots/evaluation.png)
+
+![Human review queue](docs/screenshots/review-queue.png)
+
 ## Tech stack
 
 - Python
